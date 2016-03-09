@@ -1,0 +1,17 @@
+## Installing Debian on Pi2
+
+See the instructions at [http://sjoerd.luon.net/posts/2015/02/debian-jessie-on-rpi2/](http://sjoerd.luon.net/posts/2015/02/debian-jessie-on-rpi2/).
+
+Instructions for RedHat linux system:
+
+1. Download jessie-rpi2-20150705.img.gz
+1. Install bmaptool
+1. Insert micro-SD. On my system it was recognized as /dev/mmcblk0, and existing partitions were automatically mounted. Those must be unmouted.
+1. mount | fgrep mmcblk0 | awk '{print $1}'
+1. umount /dev/mmcblk0p1
+1. bmaptool copy --nobmap jessie-rpi2-20150705.img.gz /dev/mmcblk0
+
+Plug SD into Pi 2. Boot with either a HDMI/USB monitor/keyboard or a serial console.
+
+
+    
