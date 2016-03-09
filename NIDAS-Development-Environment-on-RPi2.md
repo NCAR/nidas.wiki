@@ -14,6 +14,7 @@ Login as "daq".
     deb ftp://ftp.eol.ucar.edu/pub/temp/users/maclean/debian/ jessie main
     EOL
     sudo cp /tmp/eol.list /etc/apt/sources.list.d
+    sudo apt-get update
 
     mkdir git
     cd git
