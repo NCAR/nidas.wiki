@@ -10,6 +10,11 @@ Create a mortal user, in this case "daq", or use any account name you want. Add 
 Login as "daq".
 
     sudo apt-get install build-essential git scons libxerces-c-dev gsl
+    cat << EOL > /tmp/eol.list
+    deb ftp://ftp.eol.ucar.edu/pub/temp/users/maclean/debian/ jessie main
+    EOL
+    sudo cp /tmp/eol.list /etc/apt/sources.list.d
+
     mkdir git
     cd git
     git clone http://github.com/ncareol/nidas
