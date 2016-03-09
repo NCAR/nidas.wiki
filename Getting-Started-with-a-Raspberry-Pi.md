@@ -13,5 +13,13 @@ Instructions for RedHat linux system:
 
 Plug SD into Pi 2. Boot with either a HDMI/USB monitor/keyboard or a serial console.
 
+Login as root, add additional packages:
+
+    apt-get update
+    apt-get install chrony
+
+
+
+
 
     
