@@ -2,7 +2,7 @@
 
 See the instructions at [http://sjoerd.luon.net/posts/2015/02/debian-jessie-on-rpi2/](http://sjoerd.luon.net/posts/2015/02/debian-jessie-on-rpi2/).
 
-Instructions for RedHat linux system:
+Instructions for copying Debian image to micro-SC on a RedHat linux system:
 
 1. Download jessie-rpi2-20150705.img.gz
 1. Install bmaptool
