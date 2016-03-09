@@ -21,7 +21,7 @@ Login as the user you created above, then:
 
     # get eol-scons and xmlrpc++ from EOL repo
     sudo apt-get update
-    sudo apt-get install eol-scons xmlrpc++
+    sudo apt-get install eol-scons xmlrpc++-dev
 
     mkdir git
     cd git
