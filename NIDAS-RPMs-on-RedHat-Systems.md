@@ -19,15 +19,15 @@ The YUM repository file is called /etc/yum.repos.d/eol-fedora.repo.
 ## Installing NIDAS on RedHat
 After enabling the repository, use yum (or dnf on more recent Fedora systems):
 
-    yum install nidas
+    sudo yum install nidas
 
 If you plan to develop software using the NIDAS headers and libraries:
 
-    yum install nidas-devel
+    sudo yum install nidas-devel
 
 The nidas package will create a directory tree at /opt/nidas, owned by root.  To do your own installs from scons, you will need, at least, group write permission on /opt/nidas. The package nidas-build, contains /etc/default/nidas-build, where you can specify the desired ownership of /opt/nidas, with the BUILD_USER and BUILD_GROUP variables.
 
-    yum install nidas-build
+    sudo yum install nidas-build
 
 The set BUILD_GROUP:
 
