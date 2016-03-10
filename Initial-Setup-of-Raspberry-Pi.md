@@ -13,6 +13,11 @@ Instructions for copying Debian image to micro-SC on a RedHat linux system:
 
 Plug SD into Pi 2. Boot with either a HDMI/USB monitor/keyboard or a serial console.
 
+Re-create ssh keys:
+
+   rm /etc/ssh/ssh_host_*_key*
+   dpkg-reconfigure openssh-server
+
 Login as root, add additional packages:
 
     apt-get update
