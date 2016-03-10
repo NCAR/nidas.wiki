@@ -18,19 +18,20 @@ From that site, download jessie-rpi2-20150705.img.gz
         cd bmap-tools
         ./bmaptool copy --nobmap ~/Downloads/jessie-rpi2-20150705.img.gz /dev/mmcblk0
 
-Plug SD into Pi 2. Boot with either a HDMI/USB monitor/keyboard or a serial console.
+Plug SD into Pi 2. Boot with either a HDMI/USB monitor/keyboard or a serial console.  Login as "root", password "debian".
 
-Re-create ssh keys:
+Change password, re-create ssh keys:
 
+    passwd
     rm /etc/ssh/ssh_host_*_key*
     dpkg-reconfigure openssh-server
 
-Login as root, add additional packages:
+Add additional packages:
 
     apt-get update
     apt-get install chrony
 
-However, unfortunately chrony does not run, dying with a "adjtimex" error.  So the above image needs some fixes.  I am building a new kernel in package form to fix it.  
+Unfortunately chrony does not run, dying with a "adjtimex" error.  So the above image needs some fixes.  I am building a new kernel in package form to fix it.  
 
 
 
