@@ -1,5 +1,7 @@
 ## NIDAS on RedHat Intel Systems
 
+ * [Installing NIDAS on RedHat x86_64 Systems](https://github.com/ncareol/nidas/wiki/NIDAS-RPMs-on-RedHat-Systems)
+
 ## NIDAS on Raspberry Pi
 
  * [Initial Setup of Raspberry Pi](https://github.com/ncareol/nidas/wiki/Initial-Setup-of-Raspberry-Pi)
