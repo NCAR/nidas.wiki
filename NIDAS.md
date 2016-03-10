@@ -11,4 +11,4 @@
 
 ## NIDAS on ARMv5 Systems
 
- * [Github WIKI page for ARMv5 systems at EOL](https://github.com/ncareol/embedded-armel/wiki)
+ * [ARMv5 systems at EOL](https://github.com/ncareol/embedded-armel/wiki)
