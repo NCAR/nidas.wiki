@@ -6,6 +6,11 @@ Create a regular, non-root user, in this case "daq", or use any account name you
     adduser --ingroup daq daq
     apt-get install sudo
     adduser daq sudo
+    
+    # Set user as owner of /opt/nidas
+    mkdir /opt/nidas
+    chown daq.daq /opt/nidas
+
 
 The following instructions download software packages from the internet to the Pi, so this assumes it is "on the net", typically booted as a DHCP client behind a router.
 
@@ -28,10 +33,6 @@ Login as the user you created above, then:
     git clone http://github.com/ncareol/nidas
     cd nidas/src
     scons BUILDS=host LINUX_MODULES=0
-
-    sudo mkdir /opt/nidas
-    sudo chown daq.daq /opt/nidas
-
     scons BUILDS=host LINUX_MODULES=0 install
 
 
