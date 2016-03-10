@@ -1,5 +1,3 @@
-Welcome to the nidas wiki!
-
 ## NIDAS RPMs for RedHat Systems
 ### Enabling EOL RPM Repository on RHEL
 
