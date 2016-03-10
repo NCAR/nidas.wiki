@@ -1,4 +1,4 @@
-# Setup Development Environment for NIDAS on RPi.
+# Building NIDAS on RPi2
 
 Create a regular, non-root user, in this case "daq", or use any account name you want. Add it to the sudo group:
 
