@@ -27,7 +27,8 @@ Login as the user you created above, then:
     cd git
     git clone http://github.com/ncareol/nidas
     cd nidas/src
-    scons BUILDS=host
+    scons BUILDS=host LINUX_MODULES=0
+
 
 
 
