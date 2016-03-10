@@ -6,7 +6,7 @@ From that site, download jessie-rpi2-20150705.img.gz
 
 ### Installing Debian on micro-SD from RedHat Linux
 
-1. Install bmaptool
+1. Install bmaptool. This wasn't trivial.  I need to add more instructions here.
 1. Insert micro-SD. On my system it was recognized as /dev/mmcblk0, and existing partitions were automatically mounted. All partitions must be unmounted before proceeding
 1. mount | fgrep mmcblk0 | awk '{print $1}'
 1. umount /dev/mmcblk0p1
