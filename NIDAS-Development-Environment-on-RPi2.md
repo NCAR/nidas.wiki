@@ -29,6 +29,11 @@ Login as the user you created above, then:
     cd nidas/src
     scons BUILDS=host LINUX_MODULES=0
 
+    sudo mkdir /opt/nidas
+    sudo chown daq.daq /opt/nidas
+
+    scons BUILDS=host LINUX_MODULES=0 install
+
 
 
 
