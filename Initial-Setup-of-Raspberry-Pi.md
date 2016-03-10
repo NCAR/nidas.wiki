@@ -12,7 +12,7 @@ From that site, download jessie-rpi2-20150705.img.gz
         umount /dev/mmcblk0p1
         unmount ...
 
-1. Install bmaptool, use it to copy image:
+1. Install bmaptool, and use it to copy the image to the SD disk:
 
         git clone git clone git://git.infradead.org/users/dedekind/bmap-tools.git
         cd bmap-tools
