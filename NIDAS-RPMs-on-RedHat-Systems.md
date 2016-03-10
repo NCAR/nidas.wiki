@@ -14,7 +14,7 @@ If you have a Fedora system, install the eol-repo-fedora package, as root or usi
     sudo rpm -ihv \
     http://www.eol.ucar.edu/software/rpms/eol-repo-fedora-1-3.noarch.rpm
 
-The YUM repository file is called /etc/yum.repos.d/eol-fedora.repo. Generally packages will be available for the most recent two versions of Fedora on 64 bit systems are available, though it may take a month or so after the release of a new version.
+The YUM repository file is called /etc/yum.repos.d/eol-fedora.repo. Generally packages will be available for the most recent two versions of 64-bit Fedora, though it may take a month or so after the release of a new version.
 
 ## Installing NIDAS on RedHat
 After enabling the repository, use yum (or dnf on more recent Fedora systems):
