@@ -17,8 +17,8 @@ Plug SD into Pi 2. Boot with either a HDMI/USB monitor/keyboard or a serial cons
 
 Re-create ssh keys:
 
-   rm /etc/ssh/ssh_host_*_key*
-   dpkg-reconfigure openssh-server
+    rm /etc/ssh/ssh_host_*_key*
+    dpkg-reconfigure openssh-server
 
 Login as root, add additional packages:
 
