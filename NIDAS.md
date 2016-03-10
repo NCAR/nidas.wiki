@@ -8,3 +8,7 @@
 
  * [Initial Setup of Raspberry Pi](https://github.com/ncareol/nidas/wiki/Initial-Setup-of-Raspberry-Pi)
  * [Building NIDAS](https://github.com/ncareol/nidas/wiki/Building-NIDAS-on-RPi2)
+
+## NIDAS on ARMv5 Systems
+
+ * [Github WIKI page for ARMv5 systems at EOL](https://github.com/ncareol/embedded-armel/wiki)
