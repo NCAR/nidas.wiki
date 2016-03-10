@@ -5,7 +5,7 @@ If you have a Red Hat Enterprise system, Scientific Linux or CentOS, install the
     sudo rpm -ihv \
     http://www.eol.ucar.edu/software/rpms/eol-repo-epel-1-3.noarch.rpm
 
-This eol-repo-epel package contains a YUM repository file on your system called /etc/yum.repos.d/eol-epel.repo.
+This will install a YUM repository file on your system called /etc/yum.repos.d/eol-epel.repo.
 
 ## Enabling EOL Repository on Fedora
 
@@ -14,7 +14,7 @@ If you have a Fedora system, install the eol-repo-fedora package, as root or usi
     sudo rpm -ihv \
     http://www.eol.ucar.edu/software/rpms/eol-repo-fedora-1-3.noarch.rpm
 
-eol-repo-fedora contains a YUM repository file on your system called /etc/yum.repos.d/eol-fedora.repo.
+The YUM repository file is called /etc/yum.repos.d/eol-fedora.repo.
 
 ## Installing NIDAS on RedHat
 After enabling the repository, use yum (or dnf on more recent Fedora systems):
