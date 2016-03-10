@@ -6,12 +6,17 @@ From that site, download jessie-rpi2-20150705.img.gz
 
 ### Installing Debian on micro-SD from RedHat Linux
 
-1. Install bmaptool. This wasn't trivial.  I need to add more instructions here.
-1. Insert micro-SD. On my system it was recognized as /dev/mmcblk0, and existing partitions were automatically mounted. All partitions must be unmounted before proceeding
-1. mount | fgrep mmcblk0 | awk '{print $1}'
-1. umount /dev/mmcblk0p1
-1. unmount ...
-1. bmaptool copy --nobmap jessie-rpi2-20150705.img.gz /dev/mmcblk0
+1. Insert micro-SD. On my system it was recognized as /dev/mmcblk0, and existing partitions were automatically mounted. All partitions must be unmounted before proceeding.
+
+        mount | fgrep mmcblk0 | awk '{print $1}'
+        umount /dev/mmcblk0p1
+        unmount ...
+
+1. Install bmaptool, use it to copy image:
+
+        git clone git clone git://git.infradead.org/users/dedekind/bmap-tools.git
+        cd bmap-tools
+        ./bmaptool copy --nobmap ~/Downloads/jessie-rpi2-20150705.img.gz /dev/mmcblk0
 
 Plug SD into Pi 2. Boot with either a HDMI/USB monitor/keyboard or a serial console.
 
