@@ -6,7 +6,7 @@ From that site, download jessie-rpi2-20150705.img.gz
 
 ### Installing Debian on micro-SD from RedHat Linux
 
-1. Insert micro-SD. On my system it was recognized as /dev/mmcblk0, and existing partitions were automatically mounted. All partitions must be unmounted before proceeding.
+1. Insert micro-SD. The disk device file will likely be /dev/mmcblk0, but you should check your system logs or mounted file systems to make sure. Existing partitions on the disk will also be automatically mounted. All partitions must be unmounted before overwriting the disk:
 
         mount | fgrep mmcblk0 | awk '{print $1}'
         umount /dev/mmcblk0p1
