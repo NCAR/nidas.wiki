@@ -1,4 +1,4 @@
-## NIDAS: NCAR In-situ Data Acquisition Software
+### NIDAS: NCAR In-situ Data Acquisition Software
 
 ## NIDAS on RedHat Intel Systems
 
