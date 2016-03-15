@@ -8,9 +8,9 @@
 
 ### Raspberry Pi
 
-We're using a Debian 8 system to cross-compile packages for the Raspberry Pi.  This system can build binaries for the ARMv7 _armhf_ Debian architecture. The RPi2 is an ARMv7 _armhf_, whereas the RPi1 is an ARMv6 and is not compatible with Debian _armhf_ binaries, but can only use Raspbian packages. Therefore we are recommending that you use a R Pi 2 for NIDAS.
+We're using a Debian 8 system to cross-compile packages for the Raspberry Pi.  This system can build binaries for the ARMv7 _armhf_ Debian architecture. The Pi 2 is an ARMv7 _armhf_, whereas the Pi 1 is an ARMv6 and is not compatible with Debian _armhf_ binaries, but can only use Raspbian packages. Therefore we are recommending that you use a Pi 2 for NIDAS.
 
- * [Initial Setup of Raspberry Pi2](https://github.com/ncareol/nidas/wiki/Initial-Setup-of-Raspberry-Pi)
+ * [Initial Setup of Raspberry Pi 2](https://github.com/ncareol/nidas/wiki/Initial-Setup-of-Raspberry-Pi)
  * [Building NIDAS](https://github.com/ncareol/nidas/wiki/Building-NIDAS-on-RPi2) (optional)
 
 ### ARMv5 Systems
@@ -19,4 +19,5 @@ We're using a Debian 8 system to cross-compile packages for the Raspberry Pi.  T
 
 ### Installing NIDAS on Debian
 
+This same procedure applies to the Raspberry Pi 2 and the ARMv5 systems.
  * [Installing NIDAS on Debian Systems](https://github.com/ncareol/nidas/wiki/Installing-NIDAS-on-Debian-Systems)
