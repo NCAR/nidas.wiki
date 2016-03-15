@@ -1,4 +1,4 @@
-This is some info on how to install and run a native Debian 8 armhf image, as opposed to Raspbian, on a Raspberry Pi 2.  
+This is some info on how to install and run a Debian 8 ARMv7, armhf distribution, as opposed to Raspbian, on a Raspberry Pi 2.  
 
 ## Warning
 
