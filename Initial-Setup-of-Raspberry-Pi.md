@@ -15,4 +15,4 @@ I've tried two approaches here:
 
 As of this writing, I'm suggesting the Raspbian approach, but keeping the info about the Debian 8 armhf image for future reference.
 
-## Installing NIDAS on Pi2
+## [Installing NIDAS on Pi2](https://github.com/ncareol/nidas/wiki/Installing-NIDAS-on-Debian-(e.g.-Raspberry-Pi2))
