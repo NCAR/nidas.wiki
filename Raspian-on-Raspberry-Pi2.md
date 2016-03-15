@@ -1,12 +1,12 @@
-These are notes on installing Raspbian on a RPi2 to be used for NIDAS data acquisition. 
+These are notes about installing Raspbian on a RPi2 to be used for NIDAS data acquisition. 
 
 They are basically the same procedure as you'll find on [Raspbian download](https://www.raspberrypi.org/downloads/raspbian/) and [Raspian linux install](https://www.raspberrypi.org/documentation/installation/installing-images/linux.md), just tailored a bit.
 
-Download 2016-02-26-raspian-jessie-lite.zip from https://www.raspberrypi.org/.  I think the jessie-lite will be sufficient for our needs, but you can install the whole distro if you want.
+Download 2016-02-26-raspian-jessie-lite.zip from https://www.raspberrypi.org/.  I think jessie-lite will be sufficient for our needs, but you can install the whole distro if you want.
 
 ## Installing Image to SD card on Linux system.
 
-Insert SD card, then umount all partitions. As root
+Insert SD card, then umount all partitions. As root:
 
     unmount /dev/mmcblk0p*
     unzip 2016-02-26-raspian-jessie-lite.zip
