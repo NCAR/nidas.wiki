@@ -3,7 +3,7 @@ ARMv7 Processor, BCM2709, 4 cores
 DRAM:  944 MiB
 ## Installing Debian on Pi2
 
-I've tried two approaches here:
+I've tried two ways of installing Debian Linux on a Pi2:
 
 * [Debian 8 armhf distribution](https://github.com/ncareol/nidas/wiki/Installing-Debian-8-armhf-on-Pi2)
   * Advantages: built for ARMv7 (RPi2), so it can use packages supported directly by Debian
