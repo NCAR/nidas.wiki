@@ -6,7 +6,7 @@ DRAM:  944 MiB
 I've tried two approaches here:
 
 * [Debian 8 armhf distribution](https://github.com/ncareol/nidas/wiki/Installing-Debian-8-armhf-on-Pi2)
-  * Advantages: built for ARMv7 (RPi2), supported directly by Debian
+  * Advantages: built for ARMv7 (RPi2), so it can use packages supported directly by Debian
   * Disadvantages: crashes in kernel builds, /proc/cpuinfo only lists one processor, one person's hack
 * Raspbian
   * Built for ARMv6 (RPi1) by Raspbian, adapted from Debian 8 by Raspbian group
