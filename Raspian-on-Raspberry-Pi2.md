@@ -89,9 +89,17 @@ As a stress test, I built the kernel:
     cp .config ../rpi2-config
     make -j4 zImage modules dtbs >& ../build.log &
 
-## Installing nidas
-    
+## Installing NIDAS
 
+Initial notes:
+    
+    echo "deb ftp://ftp.eol.ucar.edu/pub/archive/software/debian/ jessie main" > /tmp/eol.list
+    sudo cp /tmp/eol.list /etc/apt/sources.list.d
+    curl ftp://ftp.eol.ucar.edu/pub/archive/software/debian/conf/eol-prog.gpg.key | sudo apt-key add -
+    sudo apt-get update
+
+    sudo apt-get install nidas
+    sudo apt-get install xmlrpc++ xmlrpc++-dev
 
 
 
