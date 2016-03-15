@@ -1,5 +1,7 @@
 # Building NIDAS on RPi2
 
+Note that [pre-built binary packages of NIDAS](https://github.com/ncareol/nidas/wiki/Raspian-on-Raspberry-Pi2#installing-nidas) are available, so building NIDAS on a RPi2 is not necessary.
+
 Create a regular, non-root user, in this case "daq", or use any account name you want. Add it to the sudo group:
 
     addgroup daq
