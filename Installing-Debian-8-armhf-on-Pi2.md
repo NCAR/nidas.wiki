@@ -1,17 +1,15 @@
-## Installing Debian 8 armhf on Pi2
-
 This is some info on how to install and run a native Debian 8 armhf image, as opposed to Raspbian, on a Raspberry Pi 2.  
 
 ## Note:
 
 Note: I could not get this to work well.  
- 1. Under load, such as building a kernel, it would eventually freeze up with "rcu_preempt self-detected s
-tall on CPU { 0}" errors.
+ 1. Under load, such as building a kernel, it would eventually freeze up with "rcu_preempt self-detected stall on CPU { 0}" errors.
  1. /proc/cpuinfo only listed 1 processor.
  1. Chrony would fail, reporting "adjtimex" error, which might be fixed with a new kernel. (I didn't investigate using systemd-timesyncd).
 
 Therefore, as of now I'm going back to Raspbian, and these notes are for possible future reference...
 
+## Download
 
 See the instructions at [http://sjoerd.luon.net/posts/2015/02/debian-jessie-on-rpi2/](http://sjoerd.luon.net/posts/2015/02/debian-jessie-on-rpi2/).
 
