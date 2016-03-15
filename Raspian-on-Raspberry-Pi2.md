@@ -53,21 +53,22 @@ Add to /etc/fstab:
 
     /dev/mmcblk0p3  /home           ext4    defaults,noatime  0       3
 
-Move /home:
+Move existing /home to new partition on SD card. First install rsync:
 
-    sudo su -
-    cd /
-    mv home home0
-    mkdir home
-    mount /home
     apt-get update
     apt-get upgrade
     apt-get install rsync
-    rsync -a /home0/ /home
 
-logout, log back in as pi with the new /home
+    sudo su -
+    cd /
+    mv home home.old
+    mkdir home
+    mount /home 
+    rsync -a /home.old/ /home
 
-    sudo rm -rf /home0
+logout, log back in as pi with the new /home. Remove the old:
+
+    sudo rm -rf /home.old
 
 As a stress test, I built the kernel:
 
