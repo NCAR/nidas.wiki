@@ -13,5 +13,5 @@ I've tried two approaches here:
   * However, [ARMv6 vs ARMv7 on RPi2](http://www.mikronauts.com/raspberry-pi/raspberry-pi-2-raspbian-vs-linero-armv6-vs-armv7/) indicates there isn't much of a disadvantage in running ARMv6 code on ARMv7:
   * Advantages: works!
 
-As of this writing, I'm suggesting the Raspbian approach. The link for the Debian 8 armhf image has some further notes.
+As of this writing, I'm suggesting the Raspbian approach, but keeping the info about the Debian 8 armhf image for future reference.
 
