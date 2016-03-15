@@ -1,0 +1,81 @@
+These are notes on installing Raspbian on a RPi2 to be used for NIDAS data acquisition. 
+
+They are basically the same procedure as you'll find on [Raspbian download](https://www.raspberrypi.org/downloads/raspbian/) and [Raspian linux install](https://www.raspberrypi.org/documentation/installation/installing-images/linux.md), just tailored a bit.
+
+Downloaded 2016-02-26-raspian-jessie-lite.zip from https://www.raspberrypi.org/
+
+As root:
+    unmount all /dev/mmcblk0p*
+    unzip 2016-02-26-raspian-jessie-lite.zip
+    bmaptool copy --nobmap 2016-02-26-raspian-jessie-lite.zip /dev/mmcblk0
+
+Create new partition on end of disk after last sector 2658303
+    fdisk /dev/mmcblk0
+    n p 3 2658304 
+    w
+    q
+
+    mkfs.ext4 /dev/mmcblk0p3
+
+Login as pi user, password raspberry
+    df -h
+    Filesystem      Size  Used Avail Use% Mounted on
+    /dev/root       1.2G  815M  290M  74% /
+    devtmpfs        459M     0  459M   0% /dev
+    tmpfs           463M     0  463M   0% /dev/shm
+    tmpfs           463M  6.2M  457M   2% /run
+    tmpfs           5.0M  4.0K  5.0M   1% /run/lock
+    tmpfs           463M     0  463M   0% /sys/fs/cgroup
+    /dev/mmcblk0p1   60M   20M   41M  34% /boot
+
+Edit ~/.profile, add 
+    export EDITOR=vi
+
+    systemctl enable systemd-timesyncd
+
+    sudoedit /etc/systemd/timesyncd.conf
+    Servers= tardis.ntp.ucar.edu 128.117.80.253 128.117.80.254
+
+    systemctl start systemd-timesyncd
+    systemctl disable hwclock-save
+
+Add to /etc/fstab: 
+    /dev/mmcblk0p3  /home           ext4    defaults,noatime  0       3
+
+sudoedit /etc/fstab
+
+    sudo su -
+    cd /
+    mv home home0
+    mkdir home
+    mount /home
+    apt-get update
+    apt-get upgrade
+    apt-get install rsync
+    rsync -a /home0/ /home
+
+logout, log back in as pi with the new /home
+    sudo rm -rf /home0
+
+    sudo apt-get install build-essential git bc
+
+    mkdir git
+    cd git
+    git clone --depth=1 https://github.com/raspberrypi/linux
+    cd linux
+    git branch   *rpi-4.1.y
+    uname -a
+    Linux raspberrypi 4.1.18-v7+ #846 SMP Thu Feb 25 14:22:53 GMT 2016 armv7l GNU/Linux
+
+    pi@raspberrypi:~/git/linux$ make kernelversion
+    4.1.19
+
+    make bcm2709_defconfig
+    cp .config ../rpi2-config
+    make -j4 zImage modules dtbs >& ../build.log &
+
+
+
+
+
+
