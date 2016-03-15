@@ -5,44 +5,13 @@ DRAM:  944 MiB
 
 I've tried two approaches here:
 
- * Debian 8 armhf distribution
- * Raspbian
+* [Debian 8 armhf distribution](https://github.com/ncareol/nidas/wiki/Installing-Debian-8-armhf-on-Pi2)
+  * Advantages: built for ARMv7 (RPi2), supported directly by Debian
+  * Disadvantages: crashes, /proc/cpuinfo only lists one processor, one person's hack
+* Raspbian
+  * Built for ARMv6 (RPi1) by Raspbian, adapted from Debian 8 by Raspbian group
+  * However, a web posting indicates there isn't much of a disadvantage in running ARMv6 code on ARMv7:
+  * Advantages: works!
 
-As of this writing, I'm suggesting the Raspbian approach.  The Debian 8 armhf image that I tried did not work well.
+As of this writing, I'm suggesting the Raspbian approach. The link for the Debian 8 armhf image has some further notes.
 
-See the instructions at [http://sjoerd.luon.net/posts/2015/02/debian-jessie-on-rpi2/](http://sjoerd.luon.net/posts/2015/02/debian-jessie-on-rpi2/).
-
-From that site, download jessie-rpi2-20150705.img.gz
-
-### Installing Debian on micro-SD from under Linux
-
-1. Insert micro-SD. On my RedHat system the disk device file was /dev/mmcblk0, but you should check your system logs or mounted file systems to make sure. Existing partitions on the disk will also be automatically mounted. All partitions must be unmounted before overwriting the disk:
-
-        mount | fgrep mmcblk0 | awk '{print $1}'
-        umount /dev/mmcblk0p1
-        unmount ...
-
-1. Install bmaptool, and use it to copy the image to the SD disk:
-
-        git clone git://git.infradead.org/users/dedekind/bmap-tools.git
-        cd bmap-tools
-        ./bmaptool copy --nobmap ~/Downloads/jessie-rpi2-20150705.img.gz /dev/mmcblk0
-
-Plug SD into Pi 2. Boot with either a HDMI/USB monitor/keyboard or a serial console.  Login as "root", password "debian".
-
-Change password, re-create ssh keys:
-
-    passwd
-    rm /etc/ssh/ssh_host_*_key*
-    dpkg-reconfigure openssh-server
-
-Add additional packages:
-
-    apt-get update
-    apt-get install chrony
-
-Unfortunately chrony does not run, dying with a "adjtimex" error.  So the above image needs some fixes.  I am building a new kernel in package form to fix it.  
-
-
-
-    
