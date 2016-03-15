@@ -6,9 +6,9 @@ Download 2016-02-26-raspian-jessie-lite.zip from https://www.raspberrypi.org/.  
 
 ## Installing Image to SD card on Linux system.
 
-As root
+Insert SD card, then umount all partitions. As root
 
-    unmount all /dev/mmcblk0p*
+    unmount /dev/mmcblk0p*
     unzip 2016-02-26-raspian-jessie-lite.zip
     bmaptool copy --nobmap 2016-02-26-raspian-jessie-lite.zip /dev/mmcblk0
 
