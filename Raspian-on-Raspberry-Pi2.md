@@ -89,7 +89,8 @@ As a stress test, I built the kernel:
     cp .config ../rpi2-config
     make -j4 zImage modules dtbs >& ../build.log &
 
-
+## Installing nidas
+    
 
 
 
