@@ -8,7 +8,7 @@ Download 2016-02-26-raspian-jessie-lite.zip from https://www.raspberrypi.org/.  
 
 ## Installing Image to SD card on Linux system.
 
-Insert SD card, then umount all partitions. As root:
+Insert SD card, then umount all partitions. Usually the SC card appears as /dev/mmcblk0, though if you access it via a USB adaptor, it may be /dev/sdN, where N is a digit. As root, unmount the partitions:
 
     unmount /dev/mmcblk0p*
     unzip 2016-02-26-raspian-jessie-lite.zip
