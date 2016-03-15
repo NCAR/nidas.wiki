@@ -15,4 +15,4 @@ I've tried two ways of installing Debian Linux on a Pi 2:
 
 As of this writing, I'm suggesting the Raspbian approach, but keeping the info about the Debian 8 armhf image for future reference.
 
-## [Installing NIDAS on Pi 2](https://github.com/ncareol/nidas/wiki/Installing-NIDAS-on-Debian-Systems)
+## [Installing NIDAS](https://github.com/ncareol/nidas/wiki/Installing-NIDAS-on-Debian-Systems)
