@@ -5,11 +5,13 @@ They are basically the same procedure as you'll find on [Raspbian download](http
 Downloaded 2016-02-26-raspian-jessie-lite.zip from https://www.raspberrypi.org/
 
 As root:
+
     unmount all /dev/mmcblk0p*
     unzip 2016-02-26-raspian-jessie-lite.zip
     bmaptool copy --nobmap 2016-02-26-raspian-jessie-lite.zip /dev/mmcblk0
 
 Create new partition on end of disk after last sector 2658303
+
     fdisk /dev/mmcblk0
     n p 3 2658304 
     w
@@ -18,6 +20,7 @@ Create new partition on end of disk after last sector 2658303
     mkfs.ext4 /dev/mmcblk0p3
 
 Login as pi user, password raspberry
+
     df -h
     Filesystem      Size  Used Avail Use% Mounted on
     /dev/root       1.2G  815M  290M  74% /
@@ -29,7 +32,10 @@ Login as pi user, password raspberry
     /dev/mmcblk0p1   60M   20M   41M  34% /boot
 
 Edit ~/.profile, add 
+
     export EDITOR=vi
+
+Time:
 
     systemctl enable systemd-timesyncd
 
@@ -40,6 +46,7 @@ Edit ~/.profile, add
     systemctl disable hwclock-save
 
 Add to /etc/fstab: 
+
     /dev/mmcblk0p3  /home           ext4    defaults,noatime  0       3
 
 sudoedit /etc/fstab
@@ -55,6 +62,7 @@ sudoedit /etc/fstab
     rsync -a /home0/ /home
 
 logout, log back in as pi with the new /home
+
     sudo rm -rf /home0
 
     sudo apt-get install build-essential git bc
