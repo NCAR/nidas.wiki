@@ -8,7 +8,7 @@ I've tried two approaches here:
 * [Debian 8 armhf distribution](https://github.com/ncareol/nidas/wiki/Installing-Debian-8-armhf-on-Pi2)
   * Advantages: built for ARMv7 (RPi2), so it can use packages supported directly by Debian
   * Disadvantages: crashes in kernel builds, /proc/cpuinfo only lists one processor, one person's hack
-* Raspbian
+* [Raspian on RPi2](https://github.com/ncareol/nidas/wiki/Raspian-on-Raspberry-Pi2)
   * Built for ARMv6 (RPi1) by Raspbian, adapted from Debian 8 by Raspbian group
   * However, [ARMv6 vs ARMv7 on RPi2](http://www.mikronauts.com/raspberry-pi/raspberry-pi-2-raspbian-vs-linero-armv6-vs-armv7/) indicates there isn't much of a disadvantage in running ARMv6 code on ARMv7:
   * Advantages: works!
