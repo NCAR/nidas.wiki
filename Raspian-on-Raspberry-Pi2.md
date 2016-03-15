@@ -10,9 +10,15 @@ Insert SD card, then umount all partitions. As root:
 
     unmount /dev/mmcblk0p*
     unzip 2016-02-26-raspian-jessie-lite.zip
-    bmaptool copy --nobmap 2016-02-26-raspian-jessie-lite.zip /dev/mmcblk0
 
-Create new /home partition at the end of disk after last existing sector (2658303 for this SD):
+Writing the image to the SD disk with bmaptool is faster than using dd:
+    
+    cd my_git_place
+    git clone git://git.infradead.org/users/dedekind/bmap-tools.git
+    cd bmap-tools
+    ./bmaptool copy --nobmap 2016-02-26-raspian-jessie-lite.zip /dev/mmcblk0
+
+If your SD is bigger than 2 GiB, you can create new /home partition at the end of disk after last existing sector (2658303 for this SD):
 
     fdisk /dev/mmcblk0
     n p 3 2658304 
@@ -69,6 +75,8 @@ Move existing /home to new partition on SD card. First install rsync:
 logout, log back in as pi with the new /home. Remove the old:
 
     sudo rm -rf /home.old
+
+## Stress Test
 
 As a stress test, I built the kernel:
 
