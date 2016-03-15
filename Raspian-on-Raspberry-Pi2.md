@@ -2,15 +2,17 @@ These are notes on installing Raspbian on a RPi2 to be used for NIDAS data acqui
 
 They are basically the same procedure as you'll find on [Raspbian download](https://www.raspberrypi.org/downloads/raspbian/) and [Raspian linux install](https://www.raspberrypi.org/documentation/installation/installing-images/linux.md), just tailored a bit.
 
-Downloaded 2016-02-26-raspian-jessie-lite.zip from https://www.raspberrypi.org/
+Download 2016-02-26-raspian-jessie-lite.zip from https://www.raspberrypi.org/.  I think the jessie-lite will be sufficient for our needs, but you can install the whole distro if you want.
 
-As root:
+## Installing Image to SD card on Linux system.
+
+As root
 
     unmount all /dev/mmcblk0p*
     unzip 2016-02-26-raspian-jessie-lite.zip
     bmaptool copy --nobmap 2016-02-26-raspian-jessie-lite.zip /dev/mmcblk0
 
-Create new partition on end of disk after last sector 2658303
+Create new /home partition at the end of disk after last existing sector (2658303 for this SD):
 
     fdisk /dev/mmcblk0
     n p 3 2658304 
@@ -19,7 +21,7 @@ Create new partition on end of disk after last sector 2658303
 
     mkfs.ext4 /dev/mmcblk0p3
 
-Login as pi user, password raspberry
+Insert SD in Pi, boot, login as pi user, password raspberry
 
     df -h
     Filesystem      Size  Used Avail Use% Mounted on
@@ -31,11 +33,11 @@ Login as pi user, password raspberry
     tmpfs           463M     0  463M   0% /sys/fs/cgroup
     /dev/mmcblk0p1   60M   20M   41M  34% /boot
 
-Edit ~/.profile, add 
+I'm a VI user: edit ~/.profile, add 
 
     export EDITOR=vi
 
-Time:
+Setup system clock (eventually we'll use chrony, but for now systemd-timesyncd is easy):
 
     systemctl enable systemd-timesyncd
 
@@ -47,9 +49,11 @@ Time:
 
 Add to /etc/fstab: 
 
+    sudoedit /etc/fstab
+
     /dev/mmcblk0p3  /home           ext4    defaults,noatime  0       3
 
-sudoedit /etc/fstab
+Move /home:
 
     sudo su -
     cd /
@@ -64,6 +68,8 @@ sudoedit /etc/fstab
 logout, log back in as pi with the new /home
 
     sudo rm -rf /home0
+
+As a stress test, I built the kernel:
 
     sudo apt-get install build-essential git bc
 
