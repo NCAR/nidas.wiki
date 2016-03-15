@@ -3,6 +3,13 @@ ARMv7 Processor, BCM2709, 4 cores
 DRAM:  944 MiB
 ## Installing Debian on Pi2
 
+I've tried two approaches here:
+
+ * Debian 8 armhf distribution
+ * Raspbian
+
+As of this writing, I'm suggesting the Raspbian approach.  The Debian 8 armhf image that I tried did not work well.
+
 See the instructions at [http://sjoerd.luon.net/posts/2015/02/debian-jessie-on-rpi2/](http://sjoerd.luon.net/posts/2015/02/debian-jessie-on-rpi2/).
 
 From that site, download jessie-rpi2-20150705.img.gz
