@@ -20,7 +20,7 @@ Writing the image to the SD disk with bmaptool is faster than using dd:
     cd bmap-tools
     ./bmaptool copy --nobmap 2016-02-26-raspian-jessie-lite.zip /dev/mmcblk0
 
-If your SD is bigger than 2 GiB, you can create new /home partition at the end of disk after the last existing sector (2658303 for this SD):
+If your SD is bigger than 2 GiB, you can create new /home partition at the end of disk after the last existing sector (2658303 for this SD of jessie-lite):
 
     fdisk /dev/mmcblk0
     n p 3 2658304 
