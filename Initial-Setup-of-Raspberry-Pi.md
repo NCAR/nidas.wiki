@@ -1,7 +1,7 @@
-## Raspberry Pi2 Specs
+## Raspberry Pi 2 Specs
 ARMv7 Processor, BCM2709, 4 cores
 DRAM:  944 MiB
-## Installing Debian on Pi2
+## Installing Debian on Pi 2
 
 I've tried two ways of installing Debian Linux on a Pi 2:
 
