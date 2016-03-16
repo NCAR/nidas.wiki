@@ -93,7 +93,7 @@ logout, log back in as pi with the new /home. Remove the old:
 
 ## Stress Test
 
-Building the kernel is a good stress test. From the [instructions at raspberrypi.org](https://www.raspberrypi.org/documentation/linux/kernel/building.md):
+Building a kernel is a good stress test. From the [instructions at raspberrypi.org](https://www.raspberrypi.org/documentation/linux/kernel/building.md):
 
     sudo apt-get install build-essential git bc
 
@@ -102,7 +102,7 @@ Building the kernel is a good stress test. From the [instructions at raspberrypi
     git clone --depth=1 https://github.com/raspberrypi/linux
     cd linux
 
-As of Mar 16, 2016, the  version of the source was 4.1.19. The current branch is: "*rpi-4.1.y".  
+As of Mar 16, 2016, the  version of the source was 4.1.1, the current branch was "*rpi-4.1.y".  
 
     make kernelversion
     git branch
@@ -111,7 +111,7 @@ As of Mar 16, 2016, the  version of the source was 4.1.19. The current branch is
     cp .config ../rpi2-config
     time make -j4 zImage modules dtbs >& ../build.log &
 
-On a Pi 2:
+On a Pi 2, time reported:
 
     real    102m17.338s
     user    372m29.280s
