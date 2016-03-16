@@ -86,7 +86,7 @@ logout, log back in as pi with the new /home. Remove the old:
 
 ## Stress Test
 
-As a stress test, build the kernel:
+As a stress test, build the kernel. From the [instructions at raspberrypi.org](https://www.raspberrypi.org/documentation/linux/kernel/building.md):
 
     sudo apt-get install build-essential git bc
 
