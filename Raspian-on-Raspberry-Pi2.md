@@ -86,7 +86,7 @@ logout, log back in as pi with the new /home. Remove the old:
 
 ## Stress Test
 
-As a stress test, build the kernel. From the [instructions at raspberrypi.org](https://www.raspberrypi.org/documentation/linux/kernel/building.md):
+If you want to do a stress test, build the kernel. From the [instructions at raspberrypi.org](https://www.raspberrypi.org/documentation/linux/kernel/building.md):
 
     sudo apt-get install build-essential git bc
 
@@ -102,7 +102,7 @@ As of Mar 16, 2016, the  version of the source was 4.1.19. The current branch is
     
     make bcm2709_defconfig
     cp .config ../rpi2-config
-    make -j4 zImage modules dtbs >& ../build.log &
+    time make -j4 zImage modules dtbs >& ../build.log &
 
 ## Installing NIDAS
 
