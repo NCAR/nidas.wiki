@@ -58,7 +58,7 @@ If you want to select a specific editor, edit ~/.profile, set EDITOR env variabl
     export EDITOR=vi
     . ~/.profile
 
-Setup system clock (eventually we'll use chrony, but for now systemd-timesyncd is easy):
+Setup system clock (eventually we'll use chrony, but for now systemd-timesyncd is easy). Set "Servers" to appropriate NTP servers on your network:
 
     systemctl enable systemd-timesyncd
 
@@ -68,13 +68,13 @@ Setup system clock (eventually we'll use chrony, but for now systemd-timesyncd i
     systemctl start systemd-timesyncd
     systemctl disable hwclock-save
 
-Add to /etc/fstab: 
+Add and entry for /home to /etc/fstab: 
 
     sudoedit /etc/fstab
 
     /dev/mmcblk0p3  /home           ext4    defaults,noatime  0       3
 
-Move existing /home to new partition on SD card. First install rsync:
+Move existing /home to the new partition on SD card. First install rsync:
 
     apt-get update
     apt-get upgrade
