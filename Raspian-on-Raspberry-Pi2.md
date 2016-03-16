@@ -43,6 +43,9 @@ Remove SD and insert in Pi, boot, login as pi user, password raspberry.
     tmpfs           463M     0  463M   0% /sys/fs/cgroup
     /dev/mmcblk0p1   60M   20M   41M  34% /boot
 
+    uname -a
+    Linux raspberrypi 4.1.18-v7+ #846 SMP Thu Feb 25 14:22:53 GMT 2016 armv7l GNU/Linux
+
 I'm a VI user: edit ~/.profile, set EDITOR env variable, and source the profile:
 
     export EDITOR=vi
@@ -83,7 +86,7 @@ logout, log back in as pi with the new /home. Remove the old:
 
 ## Stress Test
 
-As a stress test, you can build the kernel:
+As a stress test, build the kernel:
 
     sudo apt-get install build-essential git bc
 
@@ -91,13 +94,12 @@ As a stress test, you can build the kernel:
     cd git
     git clone --depth=1 https://github.com/raspberrypi/linux
     cd linux
-    git branch   *rpi-4.1.y
-    uname -a
-    Linux raspberrypi 4.1.18-v7+ #846 SMP Thu Feb 25 14:22:53 GMT 2016 armv7l GNU/Linux
 
-    pi@raspberrypi:~/git/linux$ make kernelversion
-    4.1.19
+As of Mar 16, 2016, the  version of the source was 4.1.19. The current branch is: "*rpi-4.1.y".  
 
+    make kernelversion
+    git branch
+    
     make bcm2709_defconfig
     cp .config ../rpi2-config
     make -j4 zImage modules dtbs >& ../build.log &
