@@ -15,4 +15,4 @@ I've tried two ways of installing Debian Linux on a Pi 2:
 
 As of this writing, I'm suggesting the Raspbian approach, but keeping the info about the Debian 8 armhf image for future reference.  I expect that there will be other Debian 8 armhf solutions for Pi 2s.
 
-Yes, the current situation is confusing: we're recommending a Pi 2 because it can run the ARMv7 binaries that we build on our cross-development server. However we suggest you put ARMv6 Raspbian on it until we can find a stable ARMv7 distribution for Pi 2s.
+Yes, the current situation is confusing: we're recommending a Pi 2 because it can run the ARMv7 binaries that we build on our cross-development server. However we suggest you put ARMv6 Raspbian on it until we can find a stable ARMv7/armhf distribution for Pi 2s.
