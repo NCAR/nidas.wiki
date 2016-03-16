@@ -18,8 +18,6 @@ The following commands are all run as root.
 
 Insert SD card, then un-mount all partitions. Usually the SC card appears as /dev/mmcblk0, though if you access it via a USB adaptor, it may be /dev/sdX, where X is 'a', or 'b', etc.
 
-Unmount the partitions:
-
     unmount /dev/mmcblk0p*
 
 Writing the image to the SD disk with bmaptool is faster than using dd:
