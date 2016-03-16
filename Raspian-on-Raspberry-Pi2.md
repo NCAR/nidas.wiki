@@ -38,7 +38,11 @@ Create file system:
 
     mkfs.ext4 /dev/mmcblk0p3
 
-Remove SD and insert in Pi, boot, login as pi user, password raspberry.
+Remove the SD card when done.
+
+## Pi Customization
+
+Insert SD in the Pi, boot, login as pi user, password raspberry.
 
     df -h
     Filesystem      Size  Used Avail Use% Mounted on
