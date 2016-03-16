@@ -8,7 +8,7 @@ Download 2016-02-26-raspian-jessie-lite.zip from https://www.raspberrypi.org/.  
 
 ## Installing Image to SD card on Linux system.
 
-This procedure could be done on a Raspberry Pi, with the SD card accessed through a USB adapter.
+This procedure should work any Linux system which can access a micro-SD card, either using a micro-SD adapter in an SD slot or through a USB adapter. It could be done on a Raspberry Pi with a USB adaptor.
 
 Unzip the download:
 
