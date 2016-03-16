@@ -8,10 +8,19 @@ Download 2016-02-26-raspian-jessie-lite.zip from https://www.raspberrypi.org/.  
 
 ## Installing Image to SD card on Linux system.
 
-Insert SD card, then umount all partitions. Usually the SC card appears as /dev/mmcblk0, though if you access it via a USB adaptor, it may be /dev/sdN, where N is a digit. As root, unmount the partitions:
+This procedure could be done on a Raspberry Pi, with the SD card accessed through a USB adapter.
+
+Unzip the download:
+
+    unzip 2016-02-26-raspian-jessie-lite.zip
+
+The following commands are all run as root.  
+
+Insert SD card, then un-mount all partitions. Usually the SC card appears as /dev/mmcblk0, though if you access it via a USB adaptor, it may be /dev/sdX, where X is 'a', or 'b', etc.
+
+Unmount the partitions:
 
     unmount /dev/mmcblk0p*
-    unzip 2016-02-26-raspian-jessie-lite.zip
 
 Writing the image to the SD disk with bmaptool is faster than using dd:
     
@@ -46,7 +55,7 @@ Remove SD and insert in Pi, boot, login as pi user, password raspberry.
     uname -a
     Linux raspberrypi 4.1.18-v7+ #846 SMP Thu Feb 25 14:22:53 GMT 2016 armv7l GNU/Linux
 
-I'm a VI user: edit ~/.profile, set EDITOR env variable, and source the profile:
+If you want to select a specific editor, edit ~/.profile, set EDITOR env variable, and source the profile:
 
     export EDITOR=vi
     . ~/.profile
