@@ -57,7 +57,7 @@ Insert SD in the Pi, boot, login as pi user, password raspberry.
     uname -a
     Linux raspberrypi 4.1.18-v7+ #846 SMP Thu Feb 25 14:22:53 GMT 2016 armv7l GNU/Linux
 
-If you want to select a specific editor, edit ~/.profile and set EDITOR environment variable:
+If you want to select a specific editor, such as when running sudoedit, edit ~/.profile and set the EDITOR environment variable:
 
     export EDITOR=vi
 
