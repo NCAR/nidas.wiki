@@ -112,6 +112,7 @@ As of Mar 16, 2016, the  version of the source was 4.1.19. The current branch is
     time make -j4 zImage modules dtbs >& ../build.log &
 
 On a Pi 2:
+
     real    102m17.338s
     user    372m29.280s
     sys     20m47.590s
