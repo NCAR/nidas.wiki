@@ -2,7 +2,7 @@ These are notes about installing Raspbian on a Pi 2 to be used for NIDAS data ac
 
 Raspian is a Debian distribution for ARMv6 CPUs.  The Pi 1 is an ARMv6 CPU, whereas the 2 is an ARMv7, but is backwards compatible with an ARMv6, and so Raspbian works on both systems.
 
-They are basically the same procedure as you'll find on [Raspbian download](https://www.raspberrypi.org/downloads/raspbian/) and [Raspian linux install](https://www.raspberrypi.org/documentation/installation/installing-images/linux.md), just tailored a bit.
+This is basically the same procedure as you'll find on [Raspbian download](https://www.raspberrypi.org/downloads/raspbian/) and [Raspian linux install](https://www.raspberrypi.org/documentation/installation/installing-images/linux.md), just tailored a bit.
 
 Download 2016-02-26-raspian-jessie-lite.zip from https://www.raspberrypi.org/.  I think jessie-lite will be sufficient for our needs, but you can install the whole distro if you want.
 
