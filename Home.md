@@ -19,5 +19,5 @@ We're using a Debian 8 system to cross-compile packages for the Raspberry Pi.  T
 
 ### Installing NIDAS on Debian
 
-This same procedure applies to the ARMv7 Raspberry Pi 2 and the ARMv5 systems.
+This same procedure applies to Debian Intel x86, ARMv7 and ARMv5 systems.
  * [Installing NIDAS on Debian Systems](https://github.com/ncareol/nidas/wiki/Installing-NIDAS-on-Debian-Systems)
