@@ -20,16 +20,18 @@ Writing the image to the SD disk with bmaptool is faster than using dd:
     cd bmap-tools
     ./bmaptool copy --nobmap 2016-02-26-raspian-jessie-lite.zip /dev/mmcblk0
 
-If your SD is bigger than 2 GiB, you can create new /home partition at the end of disk after last existing sector (2658303 for this SD):
+If your SD is bigger than 2 GiB, you can create new /home partition at the end of disk after the last existing sector (2658303 for this SD):
 
     fdisk /dev/mmcblk0
     n p 3 2658304 
     w
     q
 
+Create file system:
+
     mkfs.ext4 /dev/mmcblk0p3
 
-Insert SD in Pi, boot, login as pi user, password raspberry
+Remove SD and insert in Pi, boot, login as pi user, password raspberry.
 
     df -h
     Filesystem      Size  Used Avail Use% Mounted on
@@ -41,9 +43,10 @@ Insert SD in Pi, boot, login as pi user, password raspberry
     tmpfs           463M     0  463M   0% /sys/fs/cgroup
     /dev/mmcblk0p1   60M   20M   41M  34% /boot
 
-I'm a VI user: edit ~/.profile, add 
+I'm a VI user: edit ~/.profile, set EDITOR env variable, and source the profile:
 
     export EDITOR=vi
+    . ~/.profile
 
 Setup system clock (eventually we'll use chrony, but for now systemd-timesyncd is easy):
 
@@ -110,7 +113,6 @@ Add the eol Debian repository, and apt-get the package:
     sudo apt-get update
 
     sudo apt-get install nidas
-
 
 
 
