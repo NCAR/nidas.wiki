@@ -111,6 +111,13 @@ As of Mar 16, 2016, the  version of the source was 4.1.19. The current branch is
     cp .config ../rpi2-config
     time make -j4 zImage modules dtbs >& ../build.log &
 
+On a Pi 2:
+    real    102m17.338s
+    user    372m29.280s
+    sys     20m47.590s
+
+This is 1 hours 42 minutes of real time and 372 minutes of CPU time spread over 4 cores, or about 1 hour 33 minutes each.
+
 ## Installing NIDAS
 
 Add the eol Debian repository, and apt-get the package:
