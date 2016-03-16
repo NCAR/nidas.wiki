@@ -4,7 +4,7 @@ Raspian is a Debian distribution for ARMv6 CPUs.  The Pi 1 is an ARMv6 CPU, wher
 
 This is basically the same procedure as you'll find on [Raspbian download](https://www.raspberrypi.org/downloads/raspbian/) and [Raspian linux install](https://www.raspberrypi.org/documentation/installation/installing-images/linux.md), just tailored a bit.
 
-Download 2016-02-26-raspian-jessie-lite.zip from https://www.raspberrypi.org/.  I think jessie-lite will be sufficient for our needs, but you can install the whole distro if you want.
+Download 2016-02-26-raspian-jessie-lite.zip from https://www.raspberrypi.org/.  I think jessie-lite will be sufficient for our needs, but you can install the whole distro if you want the full GUI interface.
 
 ## Installing Image to SD card on Linux system.
 
