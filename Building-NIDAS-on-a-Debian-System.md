@@ -1,4 +1,4 @@
-# Building NIDAS on a Raspberry Pi.
+# Building NIDAS on a Debian System
 
 Note that [pre-built binary packages of NIDAS](https://github.com/ncareol/nidas/wiki/Raspian-on-Raspberry-Pi2#installing-nidas) are available for Pi 2s, so building NIDAS on those systems is not necessary.
 
