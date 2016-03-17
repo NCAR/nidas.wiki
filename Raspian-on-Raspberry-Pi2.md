@@ -124,7 +124,7 @@ On a Pi 2, time reported:
     user    372m29.280s
     sys     20m47.590s
 
-This is 1 hours 42 minutes of real time and 372 minutes of CPU time spread over 4 cores, for an average of 1 hour 33 minutes each.
+This is 1 hours 42 minutes of real time and 372+20=392 minutes of CPU time spread over 4 cores, for an average of 1 hour 38 minutes each.
 
 ## Installing NIDAS
 
