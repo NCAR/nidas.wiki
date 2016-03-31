@@ -125,18 +125,3 @@ On a Pi 2, time reported:
     sys     20m47.590s
 
 This is 1 hours 42 minutes of real time and 372+20=392 minutes of CPU time spread over 4 cores, for an average of 1 hour 38 minutes each.
-
-## Installing NIDAS
-
-Add the eol Debian repository, and apt-get the package:
-    
-    echo "deb ftp://ftp.eol.ucar.edu/pub/archive/software/debian/ jessie main" > /tmp/eol.list
-    sudo cp /tmp/eol.list /etc/apt/sources.list.d
-    curl ftp://ftp.eol.ucar.edu/pub/archive/software/debian/conf/eol-prog.gpg.key | sudo apt-key add -
-
-    sudo apt-get update
-
-    sudo apt-get install nidas
-
-
-
