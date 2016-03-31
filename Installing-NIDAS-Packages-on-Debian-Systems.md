@@ -5,4 +5,8 @@ First download and install the eol-repo package. This package adds the EOL Debia
     dpkg -i eol-repo.deb
 
     sudo apt-get update
-    sudo apt-get install nidas
+
+    # install nidas for system type xxx, where xxx is rpi2, titan or viper
+    sudo apt-get install nidas-xxxx
+
+
