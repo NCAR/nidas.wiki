@@ -1,11 +1,10 @@
 ## Installing NIDAS on Debian
 
-Add the eol Debian repository, download and install the signing key, and apt-get the package:
-    
-    echo "deb ftp://ftp.eol.ucar.edu/pub/archive/software/debian/ jessie main" > /tmp/eol.list
-    sudo cp /tmp/eol.list /etc/apt/sources.list.d
-    curl ftp://ftp.eol.ucar.edu/pub/archive/software/debian/conf/eol-prog.gpg.key | sudo apt-key add -
+First download and install the eol-repo package. This package adds the EOL Debian repository to the list of those searched with the **apt-get** command.  It also adds a command **eol-apt-get** which only searches the EOL repository, which is useful on slow systems, where accessing the entire Debian repository can be time consuming.
+
+    cd /tmp    
+    curl ftp://ftp.eol.ucar.edu/pub/archive/software/debian/eol-repo.deb -o eol-repo.deb
+    dpkg -i eol-repo.deb
 
     sudo apt-get update
-
     sudo apt-get install nidas
