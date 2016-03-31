@@ -2,6 +2,8 @@
 
 Note that [pre-built binary packages of NIDAS](https://github.com/ncareol/nidas/wiki/Raspian-on-Raspberry-Pi2#installing-nidas) are available for Pi 2s, so building NIDAS on those systems is not necessary.
 
+This is the procedure to follow if you want to build NIDAS from source.
+
 Create a regular, non-root user, in this case "daq", or use any account name you want. Add it to the sudo group:
 
     addgroup daq
@@ -21,10 +23,13 @@ Login as the user you created above, then:
     sudo apt-get install build-essential git curl scons libxerces-c-dev \
         libbluetooth-dev libbz2-dev libgsl0-dev libcap-dev
 
-    # add EOL debian repository
-    echo "ftp://ftp.eol.ucar.edu/pub/temp/users/maclean/debian/ jessie main" > /tmp/eol.list
-    sudo cp /tmp/eol.list /etc/apt/sources.list.d
-    curl ftp://ftp.eol.ucar.edu/pub/temp/users/maclean/debian/conf/eol-prog.gpg.key | sudo apt-key add -
+    # add EOL Debian repository
+    cd /tmp    
+    curl ftp://ftp.eol.ucar.edu/pub/archive/software/debian/eol-repo.deb -o eol-repo.deb
+    dpkg -i eol-repo.deb
+
+    # this may not be necessary
+    # curl ftp://ftp.eol.ucar.edu/pub/temp/users/maclean/debian/conf/eol-prog.gpg.key | sudo apt-key add -
 
     # get eol-scons and xmlrpc++ from EOL repo
     sudo apt-get update
