@@ -50,11 +50,10 @@ If your SD is bigger than 2 GiB, you can create new /home partition at the end o
     3 
     2707456 
     w
-    q
 
 Create file system:
 
-    mkfs.ext4 /dev/mmcblk0p3
+    mkfs.ext4 ${fdev}p3
 
 Remove the SD card when done.
 
