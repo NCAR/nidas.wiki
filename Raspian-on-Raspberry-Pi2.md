@@ -16,21 +16,37 @@ Unzip the download:
 
 The following commands are all run as root.  
 
-Insert SD card, then un-mount all partitions. Usually the SC card appears as /dev/mmcblk0, though if you access it via a USB adaptor, it may be /dev/sdX, where X is 'a', or 'b', etc.
+Insert SD card, wait a second or two then determine the device name of the micro-SD:
 
-    unmount /dev/mmcblk0p*
+    mount | grep media
 
-Writing the image to the SD disk with bmaptool is faster than using dd:
+Usually the SC card appears as /dev/mmcblk0, though if you access it via a USB adaptor, it may be /dev/sdX, where X is 'a', or 'b', etc.  Set a bash shell variable to the name of the device. for example:
+
+    fdev=/dev/mmcblk0
+
+Unmount all partitions:
+
+    umount $fdev*
+
+Check that they all unmounted:
+
+    mount | grep media
+
+Writing the image to the SD disk with bmaptool is faster than using dd. But bmaptool can't uncompress .zip files.
     
     cd my_git_place
     git clone git://git.infradead.org/users/dedekind/bmap-tools.git
     cd bmap-tools
-    ./bmaptool copy --nobmap 2016-02-26-raspian-jessie-lite.zip /dev/mmcblk0
+    unzip 2016-05-10-raspbian-jessie-lite.zip
+    ./bmaptool copy --nobmap 2016-05-10-raspbian-jessie-lite.img $fdev
 
-If your SD is bigger than 2 GiB, you can create new /home partition at the end of disk after the last existing sector (2658303 for this SD of jessie-lite):
+If your SD is bigger than 2 GiB, you can create new /home partition at the end of disk after the last existing sector (2707456) for this SD of jessie-lite):
 
-    fdisk /dev/mmcblk0
-    n p 3 2658304 
+    fdisk $fdev
+    n 
+    p 
+    3 
+    2707456 
     w
     q
 
