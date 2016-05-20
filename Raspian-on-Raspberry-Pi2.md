@@ -32,7 +32,9 @@ Check that they all unmounted:
 
     mount | grep media
 
-Writing the image to the SD disk with bmaptool is faster than using dd. But bmaptool can't uncompress .zip files.
+Writing the image to the SD disk with bmaptool is faster than using dd. But bmaptool can't uncompress .zip files, so it must be uncompressed first:
+   
+    unzip 2016-05-10-raspbian-jessie-lite.zip
     
     cd my_git_place
     git clone git://git.infradead.org/users/dedekind/bmap-tools.git
