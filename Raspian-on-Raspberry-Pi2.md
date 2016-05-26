@@ -82,7 +82,19 @@ Then source the profile:
 
     . ~/.profile
 
-Setup system clock (eventually we'll use chrony, but for now systemd-timesyncd is easy). Set "Servers" to appropriate NTP servers on your network:
+Setup system clock:
+
+    apt-get install chrony
+
+    sudoedit /etc/chrony/chrony.conf
+
+Add lines for your network, eg:
+    server tardis.ntp.ucar.edu offline minpoll 8
+    initstepslew 30 tardis.ntp.ucar.edu
+
+    sudo systemctl restart chrony
+
+Old way with systemd-timesyncd:
 
     systemctl enable systemd-timesyncd
 
