@@ -42,14 +42,13 @@ Writing the image to the SD disk with bmaptool is faster than using dd. But bmap
     unzip 2016-05-10-raspbian-jessie-lite.zip
     ./bmaptool copy --nobmap 2016-05-10-raspbian-jessie-lite.img $fdev
 
-If your SD is bigger than 2 GiB, you can create new /home partition at the end of disk after the last existing sector (2707456) for this SD of jessie-lite):
+Writing this image to a 32GB SD resulted in this on bootup of a RPi2:
 
-    fdisk $fdev
-    n 
-    p 
-    3 
-    2707456 
-    w
+    Filesystem      Size  Used Avail Use% Mounted on
+    /dev/root        29G  849M   27G   4% /
+    /dev/mmcblk0p1   63M   21M   43M  33% /boot
+
+mou
 
 Create file system:
 
