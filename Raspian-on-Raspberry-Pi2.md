@@ -48,7 +48,23 @@ Writing this image to a 32GB SD resulted in this on bootup of a RPi2:
     /dev/root        29G  849M   27G   4% /
     /dev/mmcblk0p1   63M   21M   43M  33% /boot
 
-mou
+Expand partition 2
+
+    fdisk $fdev
+    d
+    2
+    n
+    p
+    137216
+    +2G
+    n
+    p
+    3
+    4331520
+    return
+    w
+
+    mkfs.ext4 /dev/mmcblk0p3
 
 Create file system:
 
