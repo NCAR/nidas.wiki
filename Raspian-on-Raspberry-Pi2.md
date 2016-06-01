@@ -90,25 +90,26 @@ Insert SD in the Pi, boot, login as pi user, password raspberry.
     uname -a
     Linux raspberrypi 4.1.18-v7+ #846 SMP Thu Feb 25 14:22:53 GMT 2016 armv7l GNU/Linux
 
-If you want to select a specific editor, such as when running sudoedit, edit ~/.profile and set the EDITOR environment variable:
+Set the EDITOR environment variable:
 
     export EDITOR=vi
 
-Then source the profile:
-
-    . ~/.profile
-
 Setup system clock:
 
-    apt-get install chrony
+    sudo systemctl stop systemd-timesyncd
+    sudo systemctl disable  systemd-timesyncd
+
+    sudo apt-get install chrony
 
     sudoedit /etc/chrony/chrony.conf
 
 Add lines for your network, eg:
+
     server tardis.ntp.ucar.edu offline minpoll 8
     initstepslew 30 tardis.ntp.ucar.edu
 
-    sudo systemctl restart chrony
+    sudo systemctl enable chrony
+    sudo systemctl start chrony
 
 Old way with systemd-timesyncd:
 
