@@ -25,5 +25,6 @@ This following procedure applies to Debian x86_64, ARMv7 and ARMv5 systems.
  * [Installing NIDAS on Debian](https://github.com/ncareol/nidas/wiki/Installing-NIDAS-Packages-on-Debian-Systems)
 
 ## Building NIDAS from source
+ * [Building NIDAS on RedHat](https://github.com/ncareol/nidas/wiki/Building-NIDAS-on-RedHat)
  * [Building NIDAS on Debian](https://github.com/ncareol/nidas/wiki/Building-NIDAS-on-a-Debian-System)
- * [Building NIDAS from Docker](https://github.com/ncareol/nidas/wiki/Cross-building-NIDAS-for-ARM-from-a-Docker-Container)
+ * [Cross-building NIDAS from Docker](https://github.com/ncareol/nidas/wiki/Cross-building-NIDAS-for-ARM-from-a-Docker-Container)
