@@ -4,8 +4,9 @@ Note that [pre-built binary packages of NIDAS](https://github.com/ncareol/nidas/
 
 This is the procedure to follow if you want to build NIDAS from source.
 
-Create a regular, non-root user, in this case "daq", or use any account name you want. Add it to the sudo group:
+It's wise to use a non-root user instead of doing everything from the root account. Here are commands to add a user named "daq" (or use any account name you want), and add it to the sudo group:
 
+```sh
     addgroup daq
     adduser --ingroup daq daq
     apt-get install sudo
@@ -14,6 +15,7 @@ Create a regular, non-root user, in this case "daq", or use any account name you
     # Set user as owner of /opt/nidas
     mkdir /opt/nidas
     chown daq.daq /opt/nidas
+```
 
 The following instructions download software packages from the internet to the Pi, so this assumes it is "on the net", typically booted as a DHCP client behind a router.
 
@@ -42,7 +44,7 @@ The install step assumes you have write access to the PREFIX directory.  The LIN
 
 # Cross building NIDAS for ARM from a Docker Container
 1. Install docker on your system.
-1. Login as a docker-enabled user. Note that adding docker privileges to a user can be a significant security issue.
+1. Login as a docker-enabled user. Note that adding docker privileges to a user can be a significant security issue. Check with your sys admin.
 1. cd to a nidas tree, cloned from git, then :
    ```sh
     scripts/run_docker_build.sh arch
@@ -50,11 +52,17 @@ The install step assumes you have write access to the PREFIX directory.  The LIN
     where arch is armel (Eurotech Viper or Titan), armhf (RPi2) or armbe (Eurotech Vulcan).  The docker image will be downloaded from the Docker Hub if necessary.
 1. Within the docker container:
    ```sh
-    cd nidas/srfc
+    cd nidas/src
     scons BUILDS=arch 
-    scons BUILDS=arch PREFIX=/usr/local install
     exit
    ```
-The last install step requires that you have write access to PREFIX. Add LINUX_MODULES=0 option when building for a Raspberry Pi 2.
+In the scons step, add a LINUX_MODULES=0 option when building for a Raspberry Pi 2, since we don't yet have support for building the NIDAS kernel modules on a Pi 2.
 
-1. Install the _nidas-buildeol_ package from the eol repository. This package will create a _eol_ group (gid 1342) on your system, and will essure that the _eol_ group has read/write access to /opt/nidas. In this way you can install to /opt/nidas from within a docker container.
+The scons build a will create binaries in a **nidas/src/buildXXX** directory, where XXX is **_armbe** or **_armhf** or an empty string if building for the native architecture.
+
+The docker container is run as user **builder**, uid 1000, group **eol**, gid **1342**. That user must have read/write access to the NIDAS tree in order to do the build.  You could give full world read/write access to the nidas tree, or create an **eol(1342)** group and provide read/write to **eol**.  Installing the **nidas-buildeol** package on your host from the eol repository will do this for you.
+
+The usual place to install NIDAS binaries is to **/opt/nidas**, which is available as a bind mount within the docker container. If you have installed the **nidas-buildeol** package **/opt/nidas** will also be writable by the **eol** group. In this way you can install the binaries to **/opt/nidas** from within a docker container:
+```sh
+scons BUILDS=arch install
+```
