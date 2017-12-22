@@ -4,18 +4,6 @@ Note that [pre-built binary packages of NIDAS](https://github.com/ncareol/nidas/
 
 This is the procedure to follow if you want to build NIDAS from source.
 
-It's wise to use a non-root user instead of doing everything from the root account. Here are commands to add a user named "daq" (or use any account name you want), and add it to the sudo group:
-
-```sh
-    addgroup daq
-    adduser --ingroup daq daq
-    apt-get install sudo
-    adduser daq sudo
-    
-    # Set user as owner of /opt/nidas
-    mkdir /opt/nidas
-    chown daq.daq /opt/nidas
-```
 
 The following instructions download software packages from Debian servers on the internet, so your system must be "on the net", typically as a DHCP client behind a router.
 
