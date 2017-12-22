@@ -82,7 +82,7 @@ newgrp docker
    ```
 In the scons step, add a LINUX_MODULES=0 option when building for a Raspberry Pi 2, since we don't yet have support for building the NIDAS kernel modules for a Pi 2.
 
-The scons build a will create binaries in a **nidas/src/buildXXX** directory, where XXX is **_armbe** or **_armhf**, or an empty string if building for the native architecture.
+The scons build a will create binaries in a **nidas/src/buildXXX** directory, where XXX is **_armel**, **_armhf** or **_armbe**.
 
 The docker container is run as user **builder**, uid 1000, group **eol**, gid 1342. That user must have read/write access to the NIDAS tree in order to do the build.  You could give full world read/write access to the nidas tree, or create an **eol** (1342) group and provide read/write to **eol**.  Installing the **nidas-buildeol** package on your host from the eol repository will create the **eol** group.
 
