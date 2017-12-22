@@ -86,7 +86,7 @@ The scons build a will create binaries in a **nidas/src/buildXXX** directory, wh
 
 The docker container is run as user **builder**, uid 1000, group **eol**, gid 1342. That user must have read/write access to the NIDAS tree in order to do the build.  You could give full world read/write access to the nidas tree, or create an **eol** (1342) group and provide read/write to **eol**.  Installing the **nidas-buildeol** package on your host from the eol repository will create the **eol** group.
 
-The usual place to install NIDAS binaries is to **/opt/nidas**, which is available as a bind mount within the docker container. If you have installed the **nidas-buildeol** package **/opt/nidas** will also be writable by the **eol** group. In this way you can install the binaries to **/opt/nidas** from within the docker container:
+The usual place to install NIDAS binaries is to **/opt/nidas**, which is available as a bind mount within the docker container. If you have installed the **nidas-buildeol** package, **/opt/nidas** will be writable by the **eol** group. In this way you can install the binaries to **/opt/nidas** from within the docker container:
 ```sh
 scons BUILDS=arch install
 ```
