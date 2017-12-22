@@ -17,10 +17,10 @@ We're using a Debian 8 system to cross-compile packages for the Raspberry Pi.  T
 
  * [ARMv5 systems at EOL](https://github.com/ncareol/embedded-linux/wiki/ARMv5-Systems-at-NCAR-EOL)
 
-### Installing pre-build NIDAS packages on Debian
+### Installing pre-built NIDAS packages on Debian
 
 This same procedure applies to Debian Intel x86, ARMv7 and ARMv5 systems.
  * [Installing NIDAS on Debian Systems](https://github.com/ncareol/nidas/wiki/Installing-NIDAS-Packages-on-Debian-Systems)
 
 ### Building NIDAS from source
- * https://github.com/ncareol/nidas/wiki/Building-NIDAS-on-a-Debian-System
+ * [Building NIDAS on Debian](https://github.com/ncareol/nidas/wiki/Building-NIDAS-on-a-Debian-System)
