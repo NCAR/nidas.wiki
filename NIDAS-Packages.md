@@ -32,3 +32,5 @@ On Fedora:
 sudo rpm -ihv \
 http://www.eol.ucar.edu/software/rpms/eol-repo-fedora-1-3.noarch.rpm
 ```
+
+The YUM repository file is called /etc/yum.repos.d/eol-fedora.repo. Generally packages will be available for the most recent two versions of 64-bit Fedora, though it may take a month or so after the release of a new version.
