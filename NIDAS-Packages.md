@@ -12,6 +12,12 @@ The following packages are available on EOL repositories for installation on Red
 * nidas-autocal: NCAR/EOL/RAF autocal program
 * nidas-configedit: NCAR/EOL/RAF connfiguration editor.
 
+### Debian NIDAS packages for specific architectures
+
+* nidas-viper: nidas, nidas-modules-viper and pxaregs  for installation on Eurotech Viper.
+* nidas-titan: nidas, nidas-modules-titan and pxaregs for installation on Eurotech Titan.
+* nidas-rpi2: nidas and nidas-modules-rpi2 for Raspberry Pi2
+
 ## Adding access to EOL Debian package repository:
 ```sh
 cd /tmp    
