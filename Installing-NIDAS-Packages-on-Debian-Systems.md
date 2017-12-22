@@ -1,4 +1,4 @@
-# Getting NIDAS on Debian (For the truly impatient)
+# Getting NIDAS on Debian
 First download and install the eol-repo package. This package adds the EOL Debian repository to the list of those searched with the **apt-get** command.  It also adds a command **eol-apt-get** which only searches the EOL repository, which is useful on slow systems, where accessing the entire Debian repository can be time consuming.
 
     cd /tmp    
