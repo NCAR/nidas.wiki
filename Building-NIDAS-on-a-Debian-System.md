@@ -42,7 +42,6 @@ The install step assumes you have write access to the PREFIX directory.  The LIN
 
 # Cross building NIDAS for ARM from a Docker Container
 1. Install docker on your system.
-1. Install the _nidas-buildeol_ package from the eol repository. This package will create a _eol_ group (gid 1342) on your system, and will essure that the _eol_ group has read/write access to /opt/nidas. In this way you can install to /opt/nidas from within a docker container.
 1. Login as a docker-enabled user. Note that adding docker privileges to a user can be a significant security issue.
 1. cd to a nidas tree, cloned from git, then :
    ```sh
@@ -57,3 +56,5 @@ The install step assumes you have write access to the PREFIX directory.  The LIN
     exit
    ```
 The last install step requires that you have write access to PREFIX. Add LINUX_MODULES=0 option when building for a Raspberry Pi 2.
+
+1. Install the _nidas-buildeol_ package from the eol repository. This package will create a _eol_ group (gid 1342) on your system, and will essure that the _eol_ group has read/write access to /opt/nidas. In this way you can install to /opt/nidas from within a docker container.
