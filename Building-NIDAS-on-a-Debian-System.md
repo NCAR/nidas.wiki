@@ -60,7 +60,7 @@ In the scons step, add a LINUX_MODULES=0 option when building for a Raspberry Pi
 
 The scons build a will create binaries in a **nidas/src/buildXXX** directory, where XXX is **_armbe** or **_armhf** or an empty string if building for the native architecture.
 
-The docker container is run as user **builder**, uid 1000, group **eol**, gid **1342**. That user must have read/write access to the NIDAS tree in order to do the build.  You could give full world read/write access to the nidas tree, or create an **eol(1342)** group and provide read/write to **eol**.  Installing the **nidas-buildeol** package on your host from the eol repository will do this for you.
+The docker container is run as user **builder**, uid 1000, group **eol**, gid 1342. That user must have read/write access to the NIDAS tree in order to do the build.  You could give full world read/write access to the nidas tree, or create an **eol(1342)** group and provide read/write to **eol**.  Installing the **nidas-buildeol** package on your host from the eol repository will do this for you.
 
 The usual place to install NIDAS binaries is to **/opt/nidas**, which is available as a bind mount within the docker container. If you have installed the **nidas-buildeol** package **/opt/nidas** will also be writable by the **eol** group. In this way you can install the binaries to **/opt/nidas** from within a docker container:
 ```sh
