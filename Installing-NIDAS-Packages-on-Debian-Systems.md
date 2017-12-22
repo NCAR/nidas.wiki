@@ -1,4 +1,4 @@
-# Getting Nida on Debian (For the truly impatient)
+# Getting NIDAS on Debian (For the truly impatient)
 First download and install the eol-repo package. This package adds the EOL Debian repository to the list of those searched with the **apt-get** command.  It also adds a command **eol-apt-get** which only searches the EOL repository, which is useful on slow systems, where accessing the entire Debian repository can be time consuming.
 
     cd /tmp    
@@ -9,6 +9,24 @@ First download and install the eol-repo package. This package adds the EOL Debia
 
     # install nidas for system type xxx, where xxx is rpi2, titan or viper
     sudo apt-get install nidas-xxxx
+
+# Cross building NIDAS for ARM from a Docker Container
+1. Install docker on your system.
+1. Install the _nidas-buildeol_ package from the eol repository. This package will create a _eol_ group (gid 1342) on your system, and will essure that the _eol_ group has read/write access to /opt/nidas. In this way you can install to /opt/nidas from within a docker container.
+1. Login as a docker-enabled user. Note that adding docker privileges to a user can be a significant security issue.
+1. cd to a nidas tree, cloned from git, then :
+   ```sh
+    scripts/run_docker_build.sh arch
+   ```
+    where arch is armel (Eurotech Viper or Titan), armhf (RPi2) or armbe (Eurotech Vulcan).  The docker image will be downloaded from the Docker Hub if necessary.
+1. Within the docker container:
+   ```sh
+    cd nidas/srfc
+    scons BUILDS=arch
+    scons BUILDS=arch install
+    exit
+   ```
+The last install step requires that you have write access
 
 # Building Nidas (Manually) on Debian
 Standard building preqs are required:
