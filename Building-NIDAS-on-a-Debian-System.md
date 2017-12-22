@@ -49,7 +49,6 @@ The install step assumes you have write access to the PREFIX directory.  The LIN
 
 # Cross building NIDAS for ARM from a Docker Container
 
-NIDAS for ARM systems can be built from within a Docker container.
 ## Setup Docker
 
 Note that running docker on your system may raise security concerns. Check with your sys admin.
