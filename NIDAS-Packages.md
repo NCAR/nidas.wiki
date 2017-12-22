@@ -20,3 +20,15 @@ dpkg -i eol-repo.deb
 ```
 
 ## Adding access to EOL RPM repository:
+
+On RHEL systems:
+```sh
+sudo rpm -ihv \
+http://www.eol.ucar.edu/software/rpms/eol-repo-epel-1-3.noarch.rpm
+```
+
+On Fedora:
+```sh
+sudo rpm -ihv \
+http://www.eol.ucar.edu/software/rpms/eol-repo-fedora-1-3.noarch.rpm
+```
