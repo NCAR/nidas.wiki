@@ -6,7 +6,7 @@ The following packages are available on EOL repositories for installation on Red
 * nidas-libs: NIDAS shareable libraries
 * nidas: The main package of NIDAS binaries, installing will also install nidas-libs, nidas-min
 * nidas-modules: Linux kernel modules for NIDAS, used on PC104 systems, and for USB TwoD acquisition.
-* nidas-devel: NIDAS header files, and shareable libraries with symbolic links for building software using NIDAS
+* nidas-devel: NIDAS header files, symbolic links to shareable libraries and a pkg-config file, to support building software using NIDAS
 * nidas-daq: Contains /etc/default/nidas-daq, specifying the user name for running data acquisition processes, and udev rules to provide read/write permission on devices such as /dev/ttyS* and /dev/usbtwod* which may be used for data acquisition.
 * nidas-autocal: NCAR/EOL/RAF autocal program
 * nidas-configedit: NCAR/EOL/RAF connfiguration editor.
