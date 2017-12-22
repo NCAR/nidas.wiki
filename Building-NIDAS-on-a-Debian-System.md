@@ -17,7 +17,7 @@ It's wise to use a non-root user instead of doing everything from the root accou
     chown daq.daq /opt/nidas
 ```
 
-The following instructions download software packages from the internet to the Pi, so this assumes it is "on the net", typically booted as a DHCP client behind a router.
+The following instructions download software packages from Debian servers on the internet, so your system must be "on the net", typically as a DHCP client behind a router.
 
 Login as the user you created above, then:
 ```sh
@@ -45,9 +45,11 @@ Login as the user you created above, then:
     # or install to somewhere else
     scons BUILDS=host LINUX_MODULES=0 PREFIX=/usr/local install
 ```
-The install step assumes you have write access to the PREFIX directory.  The LINUX_MODULES=0 setting turns off building of Linux kernel modules. These modules are currently used on Eurotech Vipers, Titans and Vulcans.
+The install step assumes you have write access to the PREFIX directory.  The LINUX_MODULES=0 setting turns off building of Linux kernel modules. These modules are currently only used on Eurotech Vipers, Titans and Vulcans.
 
 # Cross building NIDAS for ARM from a Docker Container
+
+NIDAS for ARM systems can be built from within a Docker container.
 ## Setup Docker
 
 Note that running docker on your system may raise security concerns. Check with your sys admin.
@@ -72,7 +74,7 @@ newgrp docker
    ```sh
     scripts/run_docker_build.sh arch
    ```
-    where arch is armel (Eurotech Viper or Titan), armhf (RPi2) or armbe (Eurotech Vulcan). The docker image will be downloaded from the Docker Hub if necessary.
+    where arch is "armel" (Eurotech Viper or Titan), "armhf" (RPi2) or "armbe" (Eurotech Vulcan). The docker image will be downloaded from the Docker Hub if necessary.
 1. Within the docker container:
    ```sh
     cd nidas/src
@@ -81,7 +83,7 @@ newgrp docker
    ```
 In the scons step, add a LINUX_MODULES=0 option when building for a Raspberry Pi 2, since we don't yet have support for building the NIDAS kernel modules for a Pi 2.
 
-The scons build a will create binaries in a **nidas/src/buildXXX** directory, where XXX is **_armbe** or **_armhf** or an empty string if building for the native architecture.
+The scons build a will create binaries in a **nidas/src/buildXXX** directory, where XXX is **_armbe** or **_armhf**, or an empty string if building for the native architecture.
 
 The docker container is run as user **builder**, uid 1000, group **eol**, gid 1342. That user must have read/write access to the NIDAS tree in order to do the build.  You could give full world read/write access to the nidas tree, or create an **eol** (1342) group and provide read/write to **eol**.  Installing the **nidas-buildeol** package on your host from the eol repository will create the **eol** group.
 
