@@ -1,3 +1,4 @@
+## Summary List
 The following packages are available on EOL repositories for installation on RedHat and Debian (jessie) systems:
 
 * nidas-min: Run-time linker configuration (/etc/ld.so.conf.d/nidas.conf) and pkgconfig file for NIDAS
@@ -10,3 +11,12 @@ The following packages are available on EOL repositories for installation on Red
 * nidas-daq: Contains /etc/default/nidas-daq, specifying the user name for running data acquisition processes, and udev rules to provide read/write permission on devices such as /dev/ttyS* and /dev/usbtwod* which may be used for data acquisition.
 * nidas-autocal: NCAR/EOL/RAF autocal program
 * nidas-configedit: NCAR/EOL/RAF connfiguration editor.
+
+## Adding access to EOL Debian package repository:
+```sh
+cd /tmp    
+curl ftp://ftp.eol.ucar.edu/pub/archive/software/debian/eol-repo.deb -o eol-repo.deb
+dpkg -i eol-repo.deb
+```
+
+## Adding access to EOL RPM repository:
