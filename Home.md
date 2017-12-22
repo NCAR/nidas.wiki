@@ -31,17 +31,3 @@ This following procedure applies to Debian x86_64, ARMv7 and ARMv5 systems.
  * [Building NIDAS on Debian](https://github.com/ncareol/nidas/wiki/Building-NIDAS-on-a-Debian-System)
  * [Cross-building NIDAS from Docker](https://github.com/ncareol/nidas/wiki/Cross-building-NIDAS-for-ARM-from-a-Docker-Container)
 
-# Summary of NIDAS Packages
-
-The following packages are available for installation on RedHat and Debian (jessie) systems:
-
-* nidas-min: Run-time linker configuration (/etc/ld.so.conf.d/nidas.conf) and pkgconfig file for NIDAS
-* nidas-build: Contains software development prerequisites for building NIDAS, and maintains permissions on /opt/nidas using the settings in /etc/default/nidas-build.
-* nidas-buildeol: Create eol(1342) group and sets BUILD_GROUP=eol in /etc/default/nidas-build
-* nidas-libs: NIDAS shareable libraries
-* nidas: The main package of NIDAS binaries, installing will also install nidas-libs, nidas-min
-* nidas-modules: Linux kernel modules for NIDAS, used on PC104 systems, and for USB TwoD acquisition.
-* nidas-devel: NIDAS header files, and shareable libraries with symbolic links for building software using NIDAS
-* nidas-daq: Contains /etc/default/nidas-daq, specifying the user name for running data acquisition processes, and udev rules to provide read/write permission on devices such as /dev/ttyS* and /dev/usbtwod* which may be used for data acquisition.
-* nidas-autocal: NCAR/EOL/RAF autocal program
-* nidas-configedit: NCAR/EOL/RAF connfiguration editor.
