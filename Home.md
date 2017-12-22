@@ -24,7 +24,7 @@ Our older systems are ARMv5, with PC104 expansion buses.
 ## Installing pre-built NIDAS packages on Debian
 
 This following procedure applies to Debian x86_64, ARMv7 and ARMv5 systems.
- * [Installing NIDAS on Debian](https://github.com/ncareol/nidas/wiki/Installing-NIDAS-Debian)
+ * [Installing NIDAS on Debian](https://github.com/ncareol/nidas/wiki/Installing-NIDAS-on-Debian)
 
 ### Building NIDAS from source
 
