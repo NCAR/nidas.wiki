@@ -2,7 +2,7 @@
 
 # NIDAS on RedHat x86 64 bit Systems
 
- * [Installing NIDAS on RedHat x86_64 Systems](https://github.com/ncareol/nidas/wiki/NIDAS-RPMs-on-RedHat-Systems)
+ * [Installing NIDAS on RedHat](https://github.com/ncareol/nidas/wiki/Installing-NIDAS-RPMs-on-RedHat)
  * [Building NIDAS on RedHat](https://github.com/ncareol/nidas/wiki/Building-NIDAS-on-RedHat)
  * [Cross-building NIDAS from Docker](https://github.com/ncareol/nidas/wiki/Cross-building-NIDAS-for-ARM-from-Docker)
 
@@ -24,7 +24,7 @@ Our older systems are ARMv5, with PC104 expansion buses.
 ## Installing pre-built NIDAS packages on Debian
 
 This following procedure applies to Debian x86_64, ARMv7 and ARMv5 systems.
- * [Installing NIDAS on Debian](https://github.com/ncareol/nidas/wiki/Installing-NIDAS-Packages-on-Debian-Systems)
+ * [Installing NIDAS on Debian](https://github.com/ncareol/nidas/wiki/Installing-NIDAS-Debian)
 
 ### Building NIDAS from source
 
