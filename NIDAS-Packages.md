@@ -20,8 +20,8 @@ dpkg -i eol-repo.deb
 ```
 
 ## Adding access to EOL RPM repository:
+If you have a Red Hat Enterprise system, Scientific Linux or CentOS, install the eol-repo-epel package (EPEL=Extra Packages for Enterprise Linux):
 
-On RHEL systems:
 ```sh
 sudo rpm -ihv \
 http://www.eol.ucar.edu/software/rpms/eol-repo-epel-1-3.noarch.rpm
