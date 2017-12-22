@@ -2,7 +2,7 @@
 
 # NIDAS on RedHat x86 64 bit Systems
 
- * [Installing NIDAS on RedHat](https://github.com/ncareol/nidas/wiki/Installing-NIDAS-RPMs-on-RedHat)
+ * [Installing NIDAS on RedHat](https://github.com/ncareol/nidas/wiki/Installing-NIDAS-on-RedHat)
  * [Building NIDAS on RedHat](https://github.com/ncareol/nidas/wiki/Building-NIDAS-on-RedHat)
  * [Cross-building NIDAS from Docker](https://github.com/ncareol/nidas/wiki/Cross-building-NIDAS-for-ARM-from-Docker)
 
