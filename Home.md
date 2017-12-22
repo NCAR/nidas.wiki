@@ -8,7 +8,9 @@
 
 ### Raspberry Pi, ARMv7
 
-Debian 8 has very good support for the _armhf_ architecture. The Pi 2 is an ARMv7 _armhf_, whereas the Pi 1 is an ARMv6, and is not compatible with Debian _armhf_ binaries. One must use Raspbian packages on a Pi 1. Based on a hunch that the wider Debian _armhf_ distribution will have a longer lifetime than Raspbian, we have chosen to standardize on _armhf_ and so are using Pi 2's for NIDAS rather than Pi 1s. 
+Debian 8 has very good support for the _armhf_ architecture. The Pi 2 is an ARMv7 _armhf_.  The Pi 1 is an ARMv6, and requires Raspbian packages, since ARMv6 is not compatible with Debian _armhf_ binaries.
+
+Based on a hunch that the wider Debian _armhf_ distribution will have a longer lifetime than Raspbian, we have chosen to standardize on _armhf_ and so are using Pi 2's for NIDAS rather than Pi 1s. 
 
  * [Initial Setup of Raspberry Pi 2](https://github.com/ncareol/embedded-linux/wiki/Setting-up-a-Raspberry-Pi-2-B)
 
