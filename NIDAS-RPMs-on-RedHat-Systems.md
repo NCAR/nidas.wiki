@@ -29,8 +29,10 @@ The nidas package will create a directory tree at /opt/nidas, owned by root.  To
 
     sudo yum install nidas-build
 
-The set BUILD_GROUP:
+Then set BUILD_GROUP:
 
     sudoedit  /etc/default/nidas-build
+
+Or, you can install the package **nidas-buildeol**, which will create an **eol** group, gid 1342, and sets BUILD_GROUP to **eol** in /etc/default/nidas-build
 
 After the next install of the nidas packages the permissions on /opt/nidas will be updated.
