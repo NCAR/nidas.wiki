@@ -40,7 +40,7 @@ The docker container is run as user **builder**, uid 1000, group **eol**, gid 13
     cd nidas
     scripts/run_docker_build.sh arch
    ```
-    where arch is "armel" (Eurotech Viper or Titan), "armhf" (RPi2) or "armbe" (Eurotech Vulcan). The docker image will be downloaded from the Docker Hub if necessary.
+    where arch is "armel" (Eurotech Viper or Titan), "armhf" (RPi2) or "armbe" (Eurotech Vulcan). The appropriate docker image will be downloaded from the Docker Hub if necessary.
 1. Within the docker container:
    ```sh
     cd nidas/src
