@@ -1,9 +1,9 @@
 1. Enable the EOL RPM repository as described in  [NIDAS RPMs on RedHat](https://github.com/ncareol/nidas/wiki/NIDAS-RPMs-on-RedHat-Systems)
 
-1. Also install these packages:
+1. Install these packages:
 
     ```sh
-    sudo yum install nidas-build
+    sudo yum install nidas-build nidas-min
 
     ```
 1.  Clone the NIDAS tree from GitHub:
