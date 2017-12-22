@@ -1,8 +1,9 @@
 
 ## Setup Docker
 
-### RedHat
 Note that running docker on your system may raise security concerns. Check with your sys admin.
+
+### Setup on RedHat
 
 Install docker on your system, create the docker group, start the daemon:
 ```sh
@@ -19,7 +20,7 @@ sudo usermod -a -G docker $USER
 newgrp docker
 ```
 
-### Debian
+### Setup on Debian
 TODO
 
 ## Building NIDAS from Docker container
