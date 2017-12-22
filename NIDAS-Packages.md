@@ -18,14 +18,14 @@ The following packages are available on EOL repositories for installation on Red
 * nidas-titan: nidas, nidas-modules-titan and pxaregs for installation on Eurotech Titan.
 * nidas-rpi2: nidas and nidas-modules-rpi2 for Raspberry Pi2
 
-## Adding access to EOL Debian package repository:
+## Adding access to EOL Debian package repository
 ```sh
 cd /tmp    
 curl ftp://ftp.eol.ucar.edu/pub/archive/software/debian/eol-repo.deb -o eol-repo.deb
 dpkg -i eol-repo.deb
 ```
 
-## Adding access to EOL RPM repository:
+## Adding access to EOL RPM repository
 If you have a Red Hat Enterprise system, Scientific Linux or CentOS, install the eol-repo-epel package (EPEL=Extra Packages for Enterprise Linux):
 
 ```sh
