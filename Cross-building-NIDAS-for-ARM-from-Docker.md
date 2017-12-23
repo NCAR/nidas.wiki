@@ -29,11 +29,10 @@ The docker container is run as user **builder**, uid 1000, group **eol**, gid 13
 
 1. Clone the nidas tree from GitHub, make writable by **eol** group:
     ```sh
-    mkdir git
-    cd git
+    cd my_work_space
     git clone http://github.com/ncareol/nidas
     chgrp -R eol nidas
-    chmod -R g+ws nidas
+    chmod -R g+wr nidas
     ```
 1. cd to nidas, start the Docker container:
    ```sh
