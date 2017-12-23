@@ -1,6 +1,6 @@
 # Building NIDAS on a Debian System
 
-Note that [pre-built binary packages of NIDAS](https://github.com/ncareol/nidas/wiki/Installing-NIDAS-Packages-on-Debian-Systems) are available for Pi 2s, and armel (Eurotech Viper and Titan) and armbe (Eurotech Vulcan), so building NIDAS on those systems is not necessary.
+Note that [pre-built binary packages of NIDAS](https://github.com/ncareol/nidas/wiki/Installing-NIDAS-on-Debian) are available for Pi 2s, and armel (Eurotech Viper and Titan) and armbe (Eurotech Vulcan), so building NIDAS on those systems is not necessary.
 
 This is the procedure to follow if you want to build NIDAS from source.
 
