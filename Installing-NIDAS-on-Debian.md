@@ -7,7 +7,7 @@ See [NIDAS Packages](https://github.com/ncareol/nidas/wiki/NIDAS-Packages) and [
 ```sh
     sudo apt-get update
 
-    # install nidas for system type xxx, where xxx is rpi2, titan or viper
+    # install nidas for system type xxx, where xxx is rpi2, titan, viper or amd64
     sudo apt-get install nidas-xxxx
 ```
 
