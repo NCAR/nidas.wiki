@@ -7,7 +7,7 @@ This is the procedure to follow if you want to build NIDAS from source.
 The following instructions download software packages from Debian servers on the internet, so your system must be "on the net", typically as a DHCP client behind a router.
 
 ```sh
-    sudo apt-get install build-essential git
+    sudo apt-get install build-essential git curl
 
     # add EOL Debian repository
     cd /tmp    
