@@ -19,7 +19,7 @@
     scons BUILDS=host
 
     # install to PREFIX=/opt/nidas
-    scons BUILDS=host
+    scons BUILDS=host install
 
     # or install to somewhere else
     scons BUILDS=host LINUX_MODULES=0 PREFIX=/usr/local install
