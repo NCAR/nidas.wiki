@@ -7,20 +7,18 @@ This is the procedure to follow if you want to build NIDAS from source.
 The following instructions download software packages from Debian servers on the internet, so your system must be "on the net", typically as a DHCP client behind a router.
 
 ```sh
-    sudo apt-get install build-essential git curl scons libxerces-c-dev \
-        libbluetooth-dev libbz2-dev libgsl0-dev libcap-dev
+    sudo apt-get install build-essential git
 
     # add EOL Debian repository
     cd /tmp    
     curl ftp://ftp.eol.ucar.edu/pub/archive/software/debian/eol-repo.deb -o eol-repo.deb
     dpkg -i eol-repo.deb
 
-    # get eol-scons and xmlrpc++ from EOL repo
+    # installing nidas-build will pull in necessary development packages
     sudo apt-get update
-    sudo apt-get install eol-scons xmlrpc++-dev
+    sudo apt-get install nidas-build
 
-    mkdir git
-    cd git
+    cd my_work_space
     git clone http://github.com/ncareol/nidas
     cd nidas/src
     scons BUILDS=host LINUX_MODULES=0
