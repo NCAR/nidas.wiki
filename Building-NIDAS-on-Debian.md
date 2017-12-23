@@ -16,7 +16,7 @@ The following instructions download software packages from Debian servers on the
 
     # installing nidas-build will pull in necessary development packages
     sudo apt-get update
-    sudo apt-get install nidas-build
+    sudo apt-get install nidas-build nidas-min
 
     cd my_work_space
     git clone http://github.com/ncareol/nidas
