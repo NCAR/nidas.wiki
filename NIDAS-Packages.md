@@ -14,7 +14,7 @@ The following packages are available on EOL repositories for installation on Red
 
 ### Debian NIDAS packages for specific architectures
 
-* nidas-modules-*: Linux kernel modules for NIDAS, used on PC104 systems, and for USB TwoD acquisition. "*" is titan, viper, amd64 or rpi2
+* nidas-modules-\*: Linux kernel modules for NIDAS, used on PC104 systems, and for USB TwoD acquisition. "*" is titan, viper, amd64 or rpi2
 * nidas-viper: nidas, nidas-modules-viper and pxaregs  for installation on Eurotech Viper.
 * nidas-titan: nidas, nidas-modules-titan and pxaregs for installation on Eurotech Titan.
 * nidas-rpi2: nidas and nidas-modules-rpi2 for Raspberry Pi2
