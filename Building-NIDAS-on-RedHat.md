@@ -9,8 +9,7 @@
 1.  Clone the NIDAS tree from GitHub:
 
     ```sh
-    mkdir git
-    cd git
+    cd my_work_space
     git clone http://github.com/ncareol/nidas
     ```
 1. Build with scons:
