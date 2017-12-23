@@ -1,11 +1,11 @@
 ## Summary List
 The following packages are available on EOL repositories for installation on RedHat and Debian (jessie) systems:
 
-* nidas-min: Run-time linker configuration (/etc/ld.so.conf.d/nidas.conf) and pkgconfig file for NIDAS
+* nidas-min: Run-time linker configuration (/etc/ld.so.conf.d/nidas.conf) and nidas.pc pkg-config file for NIDAS
 * nidas-libs: NIDAS shareable libraries
 * nidas: The main package of NIDAS binaries, also installs nidas-libs, nidas-min
 
-* nidas-devel: NIDAS header files, symbolic links to shareable libraries and a pkg-config file, to support building software using NIDAS
+* nidas-devel: NIDAS header files, symbolic links to shareable libraries and nidas.pc pkg-config file, to support building software using NIDAS
 * nidas-daq: Contains /etc/default/nidas-daq, specifying the user name for running data acquisition processes, and udev rules to provide read/write permission on devices such as /dev/ttyS* and /dev/usbtwod* which may be used for data acquisition.
 * nidas-build: Contains software development prerequisites for building NIDAS from source, and maintains read/write permissions on /opt/nidas using the settings in /etc/default/nidas-build.
 * nidas-buildeol: Installs nidas-build, creates eol(1342) group and sets BUILD_GROUP=eol in /etc/default/nidas-build
