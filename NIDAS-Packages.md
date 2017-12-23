@@ -4,7 +4,7 @@ The following packages are available on EOL repositories for installation on Red
 * nidas-min: Run-time linker configuration (/etc/ld.so.conf.d/nidas.conf) and pkgconfig file for NIDAS
 * nidas-libs: NIDAS shareable libraries
 * nidas: The main package of NIDAS binaries, also installs nidas-libs, nidas-min
-* nidas-modules: Linux kernel modules for NIDAS, used on PC104 systems, and for USB TwoD acquisition.
+
 * nidas-devel: NIDAS header files, symbolic links to shareable libraries and a pkg-config file, to support building software using NIDAS
 * nidas-daq: Contains /etc/default/nidas-daq, specifying the user name for running data acquisition processes, and udev rules to provide read/write permission on devices such as /dev/ttyS* and /dev/usbtwod* which may be used for data acquisition.
 * nidas-build: Contains software development prerequisites for building NIDAS from source, and maintains read/write permissions on /opt/nidas using the settings in /etc/default/nidas-build.
@@ -14,6 +14,7 @@ The following packages are available on EOL repositories for installation on Red
 
 ### Debian NIDAS packages for specific architectures
 
+* nidas-modules-*: Linux kernel modules for NIDAS, used on PC104 systems, and for USB TwoD acquisition. "*" is titan, viper, amd64 or rpi2
 * nidas-viper: nidas, nidas-modules-viper and pxaregs  for installation on Eurotech Viper.
 * nidas-titan: nidas, nidas-modules-titan and pxaregs for installation on Eurotech Titan.
 * nidas-rpi2: nidas and nidas-modules-rpi2 for Raspberry Pi2
