@@ -1,7 +1,10 @@
 # Installing NIDAS on Debian
 
 ## Enable EOL Debian repository:
-See [NIDAS Packages](https://github.com/ncareol/nidas/wiki/NIDAS-Packages) and [Adding access to EOL Debian package repository](https://github.com/ncareol/nidas/wiki/NIDAS-Packages#adding-access-to-eol-debian-package-repository).
+
+See [[NIDAS Packages|NIDAS-Packages]]
+and [[Adding access to EOL Debian package
+repository|NIDAS-Packages#adding-access-to-eol-debian-package-repository]].
 
 ## Install Packages:
 ```sh
