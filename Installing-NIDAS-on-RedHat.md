@@ -1,6 +1,6 @@
 ## Enabling EOL RPM Repository on RHEL
 
-See [NIDAS Packages](https://github.com/ncareol/nidas/wiki/NIDAS-Packages) and [Adding access to EOL RPM repository](https://github.com/ncareol/nidas/wiki/NIDAS-Packages#adding-access-to-eol-rpm-repository)
+See [[NIDAS Packages|NIDAS-Packages]] and [[Adding access to EOL RPM repository|NIDAS-Packages#adding-access-to-eol-rpm-repository]].
 
 ## Installing NIDAS on RedHat
 After enabling the repository, use yum (or dnf on more recent Fedora systems):

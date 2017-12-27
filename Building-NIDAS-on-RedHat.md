@@ -1,4 +1,4 @@
-1. Enable the EOL RPM repository as described in  [NIDAS RPMs on RedHat](https://github.com/ncareol/nidas/wiki/NIDAS-RPMs-on-RedHat-Systems)
+1. Enable the EOL RPM repository as described in [[NIDAS RPMs on RedHat|NIDAS-RPMs-on-RedHat-Systems]].
 
 1. Install these packages:
 
@@ -23,3 +23,4 @@
     # or install to somewhere else
     scons BUILDS=host LINUX_MODULES=0 PREFIX=/usr/local install
     ```
+

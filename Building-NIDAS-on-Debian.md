@@ -1,6 +1,13 @@
 # Building NIDAS on a Debian System
 
-Note that [pre-built binary packages of NIDAS](https://github.com/ncareol/nidas/wiki/Installing-NIDAS-on-Debian) are available for Pi 2s, and armel (Eurotech Viper and Titan) and armbe (Eurotech Vulcan), so building NIDAS on those systems is not necessary (and practically impossible on armel and armbe, due to limited CPU power and memory).  If you do want to build NIDAS for these systems from source, it is recommended that you use a virtual machine or docker container on an x86_64 system.  See [Building NIDAS for ARM from Docker](https://github.com/ncareol/nidas/wiki/Cross-building-NIDAS-for-ARM-from-Docker).
+Note that [[pre-built binary packages of NIDAS|Installing-NIDAS-on-Debian]]
+are available for Pi 2s, and armel (Eurotech Viper and Titan) and armbe
+(Eurotech Vulcan), so building NIDAS on those systems is not necessary (and
+practically impossible on armel and armbe, due to limited CPU power and
+memory).  If you do want to build NIDAS for these systems from source, it
+is recommended that you use a virtual machine or docker container on an
+x86_64 system.  See [[Building NIDAS for ARM from
+Docker|Cross-building-NIDAS-for-ARM-from-Docker]].
 
 ```sh
     sudo apt-get install build-essential git curl
