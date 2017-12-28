@@ -3,8 +3,7 @@
 ## Enable EOL Debian repository:
 
 See [[NIDAS Packages|NIDAS-Packages]]
-and [[Adding access to EOL Debian package
-repository|NIDAS-Packages#adding-access-to-eol-debian-package-repository]].
+and [[Adding access to EOL Debian package repository|NIDAS-Packages#adding-access-to-eol-debian-package-repository]].
 
 ## Install Packages:
 ```sh
