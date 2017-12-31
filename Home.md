@@ -1,5 +1,8 @@
 **NIDAS: NCAR In-situ Data Acquisition Software**
 
+# Introduction
+See [[NIDAS Introduction]].
+
 # NIDAS API Documentation
 
 Source API documentation is available at: https://www.eol.ucar.edu/software/nidas/doxygen/html/.  Also see the **nidas-doxygen** package at [NIDAS Packages](https://github.com/ncareol/nidas/wiki/NIDAS-Packages).
