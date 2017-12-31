@@ -1,4 +1,4 @@
-#The NCAR InSitu Data Acquisition System (NIDAS)
+# NCAR InSitu Data Acquisition System (NIDAS)
 
 NIDAS is a software system for data acquisition, archive, distribution and processing.
 It has been developed for meteorological and atmospheric research, with an emphasis
@@ -56,5 +56,4 @@ as each data system comes online.
 
 The Unidata Network Common Data Form (NetCDF) is the usual file format for processed data.
 
-NIDAS has been developed at [[UCAR/NCAR/EOL|https://www.eol.ucar.edu]] with the support of the National Science Foundation and freely available under the GNU General Public License V2.0.
-
+NIDAS has been developed at [[UCAR/NCAR/EOL|https://www.eol.ucar.edu]] with the support of the [[National Science Foundation|https://www.nsf.gov/]] and is freely available under the GNU General Public License V2.0.
