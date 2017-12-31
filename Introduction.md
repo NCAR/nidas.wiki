@@ -13,7 +13,7 @@ Network Time Protocol (NTP) from a server, or from a directly
 connected GPS with a pulse-per-second (PPS) signal.
 
 At acquisition time, minimal data interpretation is performed to differentiate
-individual samples from a sensor, assembling the data exactly as it was received
+individual messages from a sensor, assembling the data exactly as it was received
 into a sample, with the associated time-tag and an identifier of the sensor
 and data system.  The concatenated stream of samples from all sensors is then
 passed on for archival and further processing. Redundant archive of raw samples
