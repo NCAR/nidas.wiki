@@ -42,7 +42,6 @@ Support for each type of sensor in NIDAS includes code to generate processed
 samples in scientific units from the raw, acquired samples, using associated
 sensor meta-data, including time-varying calibrations.
 
-
 Processing of the raw samples can be applied in near real-time for display or quick-look
 monitoring, and at a later time as algorithms and meta-data are established or adjusted.
 Sample processing can be allocated between the microprocessors or servers
@@ -51,7 +50,7 @@ over the network for successive data reduction, derivation and display,
 using TCP or UDP protocols.
 
 Configuration of NIDAS for a field application is done in XML. The configuration
-can be stored in static form on each data system, or distributed over the network
+can be stored in static form on each data system, or provided over the network
 as each data system comes online.
 
 The Unidata Network Common Data Form (NetCDF) is the usual file format for processed data.
