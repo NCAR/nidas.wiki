@@ -9,7 +9,7 @@ atmospheric processes.
 Each sensor is sampled independently in an asynchronous manner. A time tag
 of microsecond resolution is assigned to each sample at the moment it is received,
 based on a highly accurate system clock, which is continually conditioned using
-network time protocol (NTP) from a server, or from a directly
+Network Time Protocol (NTP) from a server, or from a directly
 connected GPS with a pulse-per-second (PPS) signal.
 
 At acquisition time, minimal data interpretation is performed to differentiate
