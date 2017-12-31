@@ -3,7 +3,7 @@
 NIDAS is a software system for data acquisition, archive, distribution and processing.
 It has been developed for meteorological and atmospheric research, with an emphasis
 on efficient sampling of time series from a wide variety of research quality sensors
-at the surface and from aircraft, at rates necessary for resolving turbulent
+at the surface and on aircraft, at rates necessary for resolving turbulent
 atmospheric processes.
 
 Each sensor is sampled independently in an asynchronous manner. A time tag
