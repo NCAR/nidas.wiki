@@ -1,4 +1,4 @@
-**NIDAS: NCAR In-situ Data Acquisition Software**
+**NIDAS: NCAR InSitu Data Acquisition Software**
 
 # Introduction
 See [[Introduction]].
