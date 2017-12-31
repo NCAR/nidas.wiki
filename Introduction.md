@@ -42,8 +42,8 @@ Support for each type of sensor in NIDAS includes code to generate processed
 samples in scientific units from the raw, acquired samples, using associated
 sensor meta-data, including time-varying calibrations.
 
-Processing of the raw samples can be applied in near real-time for display or quick-look
-monitoring, and at a later time as algorithms and meta-data are established or adjusted.
+Processing of the raw samples can be applied in near real-time for display and system control,
+and at a later time as algorithms and meta-data are established or adjusted.
 Sample processing can be allocated between the microprocessors or servers
 as required by the specific application.  Processed samples can be distributed
 over the network for successive data reduction, derivation and display,
