@@ -1,7 +1,7 @@
 **NIDAS: NCAR In-situ Data Acquisition Software**
 
 # Introduction
-See [[NIDAS Introduction]].
+See [[Introduction]].
 
 # NIDAS API Documentation
 
