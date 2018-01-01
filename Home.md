@@ -3,7 +3,7 @@
 # Introduction
 See [[Introduction]].
 
-# NIDAS API Documentation
+# API Documentation
 
 Source API documentation is available at: https://www.eol.ucar.edu/software/nidas/doxygen/html/ and  http://ncareol.github.io/nidas/index.html. Also see the **nidas-doxygen** package at [NIDAS Packages](https://github.com/ncareol/nidas/wiki/NIDAS-Packages).
 
