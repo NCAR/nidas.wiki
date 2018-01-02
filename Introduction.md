@@ -33,10 +33,10 @@ cards, and for specific sensors with a USB interface.
 Sensor initialization, prompting and real-time interaction, such as providing the
 current aircraft airspeed, is also supported.
 
-NIDAS provides for a tree-structured, distributed data acquisition topology,
-where one or more small footprint data systems can be networked together or
-run in a stand-alone manner, each sampling one or more inputs, originating from
-one or more sensor transducers.
+NIDAS provides for a tree-structured, distributed, data acquisition topology,
+where one or more small footprint data systems can be networked together, each sampling 
+one or more inputs, originating from one or more sensor transducers. The 
+data systems can also run in an autonomous, stand-alone manner.
 
 Support for each type of sensor in NIDAS includes code to generate processed
 samples in scientific units from the raw, acquired samples, using associated
