@@ -26,7 +26,7 @@ system-on-a-chip microprocessors to rack-mount servers.
 A variety of sensor interfaces are supported, including RS232/422, USB,
 TCP/UDP, I2C and radio mesh networks.  PC104 expansion cards are
 also supported for sampling of analog voltages, frequency measurements and pulse
-counting, RS232/422, aircraft navigation (ARINC) and IRIG-B time codes.
+counting, RS232/422, aircraft navigation (ARINC-429) and IRIG-B time codes.
 NIDAS includes Linux driver modules, written in C, for these PC104 expansion
 cards, and for specific sensors with a USB interface.
 
