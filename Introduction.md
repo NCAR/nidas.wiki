@@ -1,10 +1,9 @@
 # NCAR InSitu Data Acquisition Software (NIDAS)
 
 NIDAS is a software system for data acquisition, archive, distribution and processing.
-It has been developed for meteorological and atmospheric research, with an emphasis
-on efficient sampling of time series from a wide variety of research quality sensors
-at the surface and on aircraft, at rates necessary for resolving turbulent
-atmospheric processes.
+It has been developed for atmospheric research, with an emphasis on efficient sampling
+of time series from a wide variety of research quality sensors at the surface and on aircraft,
+at rates necessary for resolving turbulent atmospheric processes.
 
 Each sensor is sampled independently in an asynchronous manner. A time tag
 of microsecond resolution is assigned to each sample at the moment it is received,
