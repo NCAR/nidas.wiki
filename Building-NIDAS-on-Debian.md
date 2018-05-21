@@ -13,7 +13,7 @@ is recommended that you cross-build from an x86_64 system. Docker images are ava
     # add EOL Debian repository
     cd /tmp    
     curl ftp://ftp.eol.ucar.edu/pub/archive/software/debian/eol-repo.deb -o eol-repo.deb
-    dpkg -i eol-repo.deb
+    sudo dpkg -i eol-repo.deb
 
     # installing nidas-build will pull in necessary development packages
     sudo apt-get update
