@@ -22,7 +22,7 @@ The following packages are available on EOL repositories for installation on Red
 ```sh
 cd /tmp    
 curl ftp://ftp.eol.ucar.edu/pub/archive/software/debian/eol-repo.deb -o eol-repo.deb
-dpkg -i eol-repo.deb
+sudo dpkg -i eol-repo.deb
 ```
 
 ## Adding access to EOL RPM repository
