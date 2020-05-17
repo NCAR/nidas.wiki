@@ -7,8 +7,6 @@ See [[Introduction]].
 
 Source API documentation is available at: https://www.eol.ucar.edu/software/nidas/doxygen/html/.
 
-API documentation is also at http://ncareol.github.io/nidas/index.html, but is not currently kept up-to-date.
-
 Also see the **nidas-doxygen** package at [NIDAS Packages](https://github.com/ncareol/nidas/wiki/NIDAS-Packages), which places doxygen html files on /opt/nidas/doxygen/html.
 
 # NIDAS on RedHat x86_64 Systems
