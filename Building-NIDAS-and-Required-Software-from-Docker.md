@@ -25,20 +25,20 @@ TODO
 
 ## Building libxmlrpc++
 
-libxmlrpc++ is under subversion at EOL.  In order to checkout from subversion while outside the firewall, use VPN, or ssh tunneling with a subversion proxy server.
+libxmlrpc++ is under subversion at EOL.  In order to checkout from subversion while outside the firewall, use VPN, or ssh tunneling with a subversion proxy server, see https://wiki.ucar.edu/display/SEW/SubversionProxy.
 
+Checkout xmlrpc++
 ```
 svn checkout http://svn.eol.ucar.edu/svn/eol/imports/xmlrpcpp
 cd xmlrpcpp/trunk
 ```
-
-1. Run docker image
+Run docker image
 
     ./run_docker_build.sh vortex
-1. Within container, build libxmlrpc++ package
+Within container, build libxmlrpc++ package
 
     ./build_dpkg_std.sh /tmp i386
-1. Install packages to repository
+Install packages to repository
 
     reprepro -V -b /net/ftp/pub/archive/software/debian -A i386 includedeb xenial /tmp/*.deb
 
