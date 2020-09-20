@@ -23,6 +23,22 @@ newgrp docker
 ### Setup on Debian
 TODO
 
+## Building libxmlrpc++
+1. Checkout xmlrpcpp from EOL SVN
+
+    svn checkout http://svn.eol.ucar.edu/svn/eol/imports/xmlrpcpp
+    cd xmlrpcpp/trunk
+
+1. Run docker image
+
+    ./run_docker_build.sh vortex
+1. Within container, build libxmlrpc++ package
+
+    ./build_dpkg_std.sh /tmp i386
+1. Install packages to repository
+
+    reprepro -V -b /net/ftp/pub/archive/software/debian -A i386 includedeb xenial /tmp/*.deb
+
 ## Building NIDAS from Docker container
 
 By default the docker containers are run as user **builder**, uid 1000, and group **eol**, gid 1342. That user must have read/write access to the NIDAS tree in order to do the build.  You could give full world read/write access to the nidas tree, or create an **eol** (1342) group and provide read/write to **eol**.  Installing the **nidas-buildeol** package on your host from the eol repository will create the **eol** group.
