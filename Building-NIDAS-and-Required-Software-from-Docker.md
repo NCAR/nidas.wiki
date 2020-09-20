@@ -24,10 +24,35 @@ newgrp docker
 TODO
 
 ## Building libxmlrpc++
-1. Checkout xmlrpcpp from EOL SVN
+### Setup for svn checkout of xmlrpcpp
+   For access via ssh from outside the firewall, setup a LocalForward in the .ssh/config for coming in through gate:
 
-    svn checkout http://svn.eol.ucar.edu/svn/eol/imports/xmlrpcpp
-    cd xmlrpcpp/trunk
+```file
+host gate
+    HostName gate.ucar.edu
+
+host barolo
+    ...
+    ProxyJump gate
+    LocalForward 30080 svn.eol.ucar.edu:80
+```
+
+Configure localhost:30080 as a proxy host for subversion, in .subversion/servers
+
+```file
+[groups]
+    EOL = svn.eol.ucar.edu
+[EOL]
+    http-proxy-host = localhost
+    http-proxy-port = 30080
+```
+
+Checkout
+
+```
+svn checkout http://svn.eol.ucar.edu/svn/eol/imports/xmlrpcpp
+cd xmlrpcpp/trunk
+```
 
 1. Run docker image
 
