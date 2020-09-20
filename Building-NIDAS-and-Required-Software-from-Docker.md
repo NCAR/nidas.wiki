@@ -23,9 +23,9 @@ newgrp docker
 ### Setup on Debian
 TODO
 
-## Building libxmlrpc++
+## Building xmlrpc++
 
-libxmlrpc++ is under subversion at EOL.  In order to checkout from subversion while outside the firewall, use VPN, or ssh tunneling with a subversion proxy server, see https://wiki.ucar.edu/display/SEW/SubversionProxy.
+xmlrpc++ is under subversion at EOL.  In order to checkout from subversion while outside the firewall, use VPN, or ssh tunneling with a subversion proxy server, see https://wiki.ucar.edu/display/SEW/SubversionProxy.
 
 Checkout xmlrpc++
 ```
@@ -35,7 +35,7 @@ cd xmlrpcpp/trunk
 Run docker image
 
     ./run_docker_build.sh vortex
-Within container, build libxmlrpc++ package
+Within container, build xmlrpc++ package
 
     ./build_dpkg_std.sh /tmp i386
 Install packages to repository
