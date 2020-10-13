@@ -40,11 +40,11 @@ Within container, build xmlrpc++ package
     ./build_dpkg_std.sh /tmp i386
 Install packages to repository
 
-    reprepro -V -b /net/ftp/pub/archive/software/debian -A i386 includedeb xenial /tmp/*.deb
+    reprepro -V -b /net/ftp/pub/archive/software/debian/codename-xenial -A i386 includedeb xenial /tmp/*.deb
 
 ## Building NIDAS from Docker container
 
-By default the docker containers are run as user **builder**, uid 1000, and group **eol**, gid 1342. That user must have read/write access to the NIDAS tree in order to do the build.  You could give full world read/write access to the nidas tree, or create an **eol** (1342) group and provide read/write to **eol**.  Installing the **nidas-buildeol** package on your host from the eol repository will create the **eol** group.
+By default the docker containers are run as user **ads**, uid 12900, and group **eol**, gid 1342. That user must have read/write access to the NIDAS tree in order to do the build.  You could give full world read/write access to the nidas tree, or create an **eol** (1342) group and provide read/write to **eol**.  Installing the **nidas-buildeol** package on your host from the eol repository will create the **eol** group.
 
 1. Clone the nidas tree from GitHub, make writable by **eol** group:
     ```sh
@@ -56,9 +56,13 @@ By default the docker containers are run as user **builder**, uid 1000, and grou
 1. cd to nidas, start the Docker container:
    ```sh
     cd nidas
+    docker pull docker.io/ncar/nidas-build-ubuntu-i386:xenial
     scripts/run_docker_build.sh arch
    ```
     where arch is "armel" (Eurotech Viper or Titan), "armhf" (RPi2), "armbe" (Eurotech Vulcan) or "vortex" (Vortex86DX3). The appropriate docker image will be downloaded from the Docker Hub if necessary.
+
+### SCons build of nidas
+
 1. Within the docker container:
    ```sh
     cd nidas/src
@@ -77,3 +81,11 @@ The usual place to install NIDAS binaries is to **/opt/nidas**, which is availab
    ```sh
    scons BUILDS=arch install
    ```
+
+### Building nidas debian packages
+
+#### Vortex Ubuntu Xenial packages:
+1. Within the docker container:
+   ```sh
+    cd nidas/scripts
+    ./build_dpkg.sh -I xenial -s i386
