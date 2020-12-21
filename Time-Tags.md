@@ -2,7 +2,8 @@ The NIDAS documentation directory has a [discussion of NIDAS time tagging and la
 
 The TimetagAdjuster plots discussed there are available on this wiki:
 
-[PSFD](ttadjust_plots/PSFD_ttadjust.pdf)  [QCF](ttadjust_plots/QCF_ttadjust.pdf)
+* [WCR-TEST PSFD time tag adjustment](ttadjust_plots/PSFD_ttadjust.pdf)
+* [WCR-TEST QCF time tag adjustment](ttadjust_plots/QCF_ttadjust.pdf)
 
 
 
