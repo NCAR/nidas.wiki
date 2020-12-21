@@ -1,4 +1,4 @@
-The NIDAS documentation directory has a [discussion of NIDAS time tagging and latency](https://github.com/ncareol/nidas/blob/master/doc/timetags.md).
+The NIDAS doc directory has a [discussion of NIDAS time tagging and latency](https://github.com/ncareol/nidas/blob/master/doc/timetags.md).
 
 The TimetagAdjuster plots discussed there are linked from this wiki:
 
