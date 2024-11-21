@@ -15,7 +15,6 @@ Also see the **nidas-doxygen** package at [NIDAS Packages](https://github.com/nc
  * [[Installing NIDAS on RedHat|Installing-NIDAS-on-RedHat]]
 
 ## Building NIDAS on RedHat
- * [[Building NIDAS on RedHat|Building-NIDAS-on-RedHat]]
  * [[Cross-building NIDAS for ARM from Docker|Building-NIDAS-and-Required-Software-from-Docker]]
 
 # NIDAS on Debian Systems
