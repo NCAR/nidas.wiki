@@ -3,21 +3,13 @@
 # Introduction
 See [[Introduction]].
 
-# API Documentation
+# Installing and building NIDAS
 
-Source API documentation is available at: https://www.eol.ucar.edu/software/nidas/doxygen/html/.
+Documentation for installing and building NIDAS for current targets is now
+kept in the NIDAS source repo.  See the links in the top [README
+file](https://github.com/NCAR/nidas).
 
-Also see the **nidas-doxygen** package at [NIDAS Packages](https://github.com/ncareol/nidas/wiki/NIDAS-Packages), which places doxygen html files on /opt/nidas/doxygen/html.
-
-# NIDAS on RedHat x86_64 Systems
-
-## Installing pre-built RPMs
- * [[Installing NIDAS on RedHat|Installing-NIDAS-on-RedHat]]
-
-## Building NIDAS on RedHat
- * [[Cross-building NIDAS for ARM from Docker|Building-NIDAS-and-Required-Software-from-Docker]]
-
-# NIDAS on Debian Systems
+# NIDAS on Older Debian ARM Systems
 
 ## Raspberry Pi, ARMv7
 
@@ -31,16 +23,6 @@ Based on a hunch that the wider Debian _armhf_ distribution will have a longer l
 Our older systems are ARMv5, with PC104 expansion buses.
 
  * [ARMv5 systems at EOL](https://github.com/ncareol/embedded-linux/wiki/ARMv5-Systems-at-NCAR-EOL)
-
-## Installing pre-built NIDAS packages on Debian
-
-This following procedure applies to Debian x86_64, ARMv7 and ARMv5 systems.
- * [[Installing NIDAS on Debian|Installing-NIDAS-on-Debian]]
-
-## Building NIDAS on Debian
-
- * [[Building NIDAS on Debian|Building-NIDAS-on-Debian]]
- * [[Building NIDAS from Docker|Building-NIDAS-and-Required-Software-from-Docker]]
 
 ## Time Tags
  * Some notes on NIDAS time tagging: [[doc/timetags.md|https://github.com/ncareol/nidas/blob/master/doc/timetags.md]]
