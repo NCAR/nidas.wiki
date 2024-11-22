@@ -1,28 +1,12 @@
-**NIDAS: NCAR InSitu Data Acquisition Software**
+# NIDAS: NCAR InSitu Data Acquisition Software
 
-# Introduction
-See [[Introduction]].
+The [NIDAS source repository](https://github.com/NCAR/nidas) contains the most
+current documentation, including the
+[Introduction](https://github.com/NCAR/nidas/blob/master/doc/Introduction.md)
+that originally was hosted on the wiki, the notes on [time
+tags](https://github.com/NCAR/nidas/blob/master/doc/timetags.md), and
+information on installing and building NIDAS.
 
-# Installing and building NIDAS
-
-Documentation for installing and building NIDAS for current targets is now
-kept in the NIDAS source repo.  See the links in the top [README
-file](https://github.com/NCAR/nidas).
-
-# NIDAS on Older Debian ARM Systems
-
-## Raspberry Pi, ARMv7
-
-Debian 8 has very good support for the _armhf_ architecture. The Pi 2 is an ARMv7 _armhf_.  The Pi 1 is an ARMv6, and requires Raspbian packages, since ARMv6 is not compatible with Debian _armhf_ binaries.
-
-Based on a hunch that the wider Debian _armhf_ distribution will have a longer lifetime than Raspbian, we have chosen to standardize on _armhf_ and so are using Pi 2's for NIDAS rather than Pi 1s. 
-
- * [Initial Setup of Raspberry Pi 2](https://github.com/ncareol/embedded-linux/wiki/Setting-up-a-Raspberry-Pi-2-B)
-
-## ARMv5 Systems
-Our older systems are ARMv5, with PC104 expansion buses.
-
- * [ARMv5 systems at EOL](https://github.com/ncareol/embedded-linux/wiki/ARMv5-Systems-at-NCAR-EOL)
-
-## Time Tags
- * Some notes on NIDAS time tagging: [[doc/timetags.md|https://github.com/ncareol/nidas/blob/master/doc/timetags.md]]
+See the [EOL embedded-linux repo
+wiki](https://github.com/NCAR/embedded-linux/wiki).  for building and
+installing NIDAS on older Debian ARM Systems.
